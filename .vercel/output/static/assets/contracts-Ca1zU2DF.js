@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-D3jfb0Ew.js";import{n as t}from"./docs-article-DW24gvff.js";var n=e(),r=()=>(0,n.jsx)(t,{slug:`contracts`});export{r as component};

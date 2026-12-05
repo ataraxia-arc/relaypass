@@ -1,0 +1,1 @@
+function e(e,t){return e?e.active?e.expiresAtMs<=t?`expired`:`active`:`revoked`:`none`}function t(e){return new Date(e).toISOString()}export{e as n,t};

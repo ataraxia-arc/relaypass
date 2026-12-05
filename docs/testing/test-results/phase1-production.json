@@ -1,0 +1,136 @@
+{
+  "base": "http://127.0.0.1:8081",
+  "production": true,
+  "startedAt": "2026-12-04T14:20:04.868Z",
+  "finishedAt": "2026-12-04T14:26:08.832Z",
+  "scenarios": [
+    {
+      "id": "AT-01",
+      "title": "Purchase and pre-synchronization access restriction",
+      "status": "PASS",
+      "notes": [
+        "Origin recorded version 1; destination delayed; operation demo-op-2.",
+        "Standard +10. Premium click rejected with no crystal change. Button was enabled."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-02",
+      "title": "Destination confirmation and premium functionality",
+      "status": "PASS",
+      "notes": [
+        "Confirmed version 1. Balance 10 → 20 → 70 (+10 then +50)."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-03",
+      "title": "State persistence",
+      "status": "PASS",
+      "notes": [
+        "Reload and a new context kept version 1, expiry 1798986033066, balance 60.",
+        "A delayed sync survived reload and completed once, without a second membership.",
+        "Corrupt demonstration and session storage recovered to the seeded catalog without a crash."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-04",
+      "title": "Renewal synchronization",
+      "status": "PASS",
+      "notes": [
+        "Active renewal 1 → 2. Destination expiry updated only after sync. Second click was rejected.",
+        "Expired renewal started from the current clock. New expiry 1804170081203."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-05",
+      "title": "Authorized revocation",
+      "status": "PASS",
+      "notes": [
+        "Demo member has no revoke control.",
+        "Origin revoked immediately. Destination entitlement still active before sync.",
+        "Premium stopped after destination revocation. Previous 50 crystals remained. Standard still works.",
+        "A delayed activation became obsolete after a newer revocation and did not restore premium access."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-06",
+      "title": "Failed and delayed synchronization",
+      "status": "PASS",
+      "notes": [
+        "Failed activation stayed failed across reload. Retry confirmed the same version and expiry.",
+        "Delay is labeled Delayed, distinct from Failed.",
+        "Failed renewal kept the previous destination entitlement and crystal balance. Retry then aligned expiry.",
+        "A failed revocation did not remove the last valid destination entitlement. Retry did."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-07",
+      "title": "Expiration enforcement",
+      "status": "PASS",
+      "notes": [
+        "Premium worked 30s before expiry, failed at the exact timestamp and after a 31-day jump. Reload stayed expired. No automatic renewal."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-08",
+      "title": "Account isolation",
+      "status": "PASS",
+      "notes": [
+        "Guest did not inherit the member pass, permission, or crystal balance.",
+        "A pending sync stayed with the member while the guest was selected, then confirmed only for the member.",
+        "Injected-wallet account switching was not tested. No wallet extension was present."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-09",
+      "title": "Demo and live mode isolation",
+      "status": "PASS",
+      "notes": [
+        "Live mode hid demo ownership, refused purchase and premium minting, invented no hash, and restored demo state afterward.",
+        "No injected wallet was available. Connect, reject, network switch, and balance were not executed against an extension."
+      ],
+      "console": [],
+      "error": null
+    },
+    {
+      "id": "AT-10",
+      "title": "Navigation and interactions",
+      "status": "PASS",
+      "notes": [
+        "Direct routes, including an unknown path, rendered.",
+        "Search, category, origin filter, and browser history work.",
+        "Builder validation, save, demo publish, and export work. Publish did not claim a deployment.",
+        "Copy, arcade launch, and demo reset dialog work.",
+        "Landing simulation did not create or erase saved memberships.",
+        "Mobile navigation and reduced motion both render."
+      ],
+      "console": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "error": null
+    },
+    {
+      "id": "AT-11",
+      "title": "Responsive and visual quality",
+      "status": "NOT TESTED",
+      "notes": [],
+      "console": [],
+      "error": "Screenshot matrix runs against the dev server only."
+    }
+  ]
+}

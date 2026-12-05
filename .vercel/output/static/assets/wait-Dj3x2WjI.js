@@ -1,0 +1,1 @@
+import{t as e}from"./utils-C7K7rMc4.js";async function t(t,{signal:n}={}){return new Promise((r,i)=>{if(n?.aborted){i(e(n));return}let a=()=>n?.removeEventListener(`abort`,s),o=setTimeout(()=>{a(),r()},Math.min(t,2**31-1)),s=()=>{clearTimeout(o),a(),i(e(n))};n?.addEventListener(`abort`,s,{once:!0})})}export{t};

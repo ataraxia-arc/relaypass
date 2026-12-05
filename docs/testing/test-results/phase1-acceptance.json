@@ -1,0 +1,71 @@
+{
+  "base": "http://127.0.0.1:8080",
+  "scenarios": [
+    {
+      "id": "AT-01",
+      "title": "Founders is the only public membership",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-02",
+      "title": "Arcade does not invent a crystal balance",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-03",
+      "title": "Settings does not expose a demonstration",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-04",
+      "title": "Checkout cannot broadcast a purchase",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-05",
+      "title": "My Passes is empty without a wallet",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-06",
+      "title": "Access checker rejects an invalid address",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-07",
+      "title": "Overview does not fabricate account data",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-08",
+      "title": "Integrations do not claim undeployed networks",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-09",
+      "title": "The workspace is testnet, not a demonstration",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-10",
+      "title": "Workspace routes resolve",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "id": "AT-11",
+      "title": "Mobile explore does not overflow",
+      "status": "PASS",
+      "error": ""
+    }
+  ]
+}

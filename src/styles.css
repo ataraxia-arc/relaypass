@@ -1,0 +1,346 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter-tight/500.css";
+@import "@fontsource/inter-tight/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/source-serif-4/500-italic.css";
+
+@theme {
+  --color-obsidian: #090a0f;
+  --color-surface: #12141c;
+  --color-raised: #191c26;
+  --color-line: #272a35;
+  --color-porcelain: #f5f7fa;
+  --color-secondary: #a7aab7;
+  --color-mint: #03f2d8;
+  --color-ion: #02cfec;
+  --color-blue: #169ef4;
+  --color-cobalt: #3f66ed;
+  --color-violet: #7a61e9;
+  --color-orchid: #b05ed9;
+  --color-pink: #e15cc2;
+  --font-sans: "Inter", "SF Pro Text", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter Tight", "SF Pro Display", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", ui-monospace, monospace;
+  --font-serif: "Source Serif 4", "Iowan Old Style", palatino, serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+@layer base {
+  html {
+    background: var(--color-obsidian);
+    color: var(--color-porcelain);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+    background: var(--color-obsidian);
+    color: var(--color-porcelain);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+    text-rendering: optimizeLegibility;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-mint);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-cobalt);
+    color: var(--color-porcelain);
+  }
+}
+
+.hero-title {
+  font-size: clamp(2.75rem, 6.4vw, 5.5rem);
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+}
+
+.section-title {
+  font-size: clamp(2.125rem, 4vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.page-gutter {
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.section-space {
+  padding-block: clamp(3.5rem, 7vw, 7rem);
+}
+
+.shell {
+  width: min(1120px, 100%);
+  margin-inline: auto;
+}
+
+.grid > *,
+.shell,
+.scroll-x {
+  min-width: 0;
+}
+
+.scroll-x {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.marketing-grid {
+  position: relative;
+}
+
+.marketing-grid::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0 0 auto;
+  height: 42rem;
+  background-image:
+    linear-gradient(to right, rgb(39 42 53 / 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(39 42 53 / 0.45) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+}
+
+.pass-frame {
+  background:
+    linear-gradient(var(--color-raised), var(--color-raised)) padding-box,
+    linear-gradient(135deg, var(--color-mint), var(--color-blue), var(--color-violet), var(--color-pink)) border-box;
+  border: 1px solid transparent;
+}
+
+.pass-frame.mint {
+  background:
+    linear-gradient(var(--color-raised), var(--color-raised)) padding-box,
+    linear-gradient(135deg, var(--color-mint), var(--color-ion)) border-box;
+}
+
+.pass-frame.graphite {
+  background:
+    linear-gradient(var(--color-raised), var(--color-raised)) padding-box,
+    linear-gradient(135deg, var(--color-line), var(--color-secondary)) border-box;
+}
+
+.flow-line {
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #03f2d8, #3f66ed, #e15cc2, #03f2d8);
+  background-size: 200% 100%;
+  animation: flow-shift 2.8s linear infinite;
+}
+
+@keyframes flow-shift {
+  to {
+    background-position: 200% 0;
+  }
+}
+
+.flow-path {
+  stroke-dasharray: 5 9;
+  animation: flow 2.8s linear infinite;
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -140;
+  }
+}
+
+.crystal {
+  background: linear-gradient(160deg, var(--color-mint), var(--color-cobalt) 45%, var(--color-pink));
+  clip-path: polygon(50% 0%, 100% 28%, 82% 100%, 18% 100%, 0% 28%);
+  filter: saturate(1.05);
+}
+
+.crystal.pulse {
+  animation: crystal-pop 0.6s ease;
+}
+
+@keyframes crystal-pop {
+  40% {
+    transform: scale(1.06);
+  }
+}
+
+.spectral-wash {
+  background:
+    radial-gradient(42rem 24rem at 78% 18%, rgb(122 97 233 / 0.28), transparent 62%),
+    radial-gradient(28rem 18rem at 88% 62%, rgb(3 242 216 / 0.16), transparent 60%),
+    radial-gradient(22rem 16rem at 62% 80%, rgb(225 92 194 / 0.14), transparent 64%);
+}
+
+.nav-link {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.spectral-pass {
+  position: relative;
+  height: 100%;
+  min-height: 11rem;
+  isolation: isolate;
+}
+
+.spectral-pass-layer {
+  position: absolute;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(160deg, rgb(18 20 28 / 0.2), rgb(9 10 15 / 0.45)) padding-box,
+    linear-gradient(135deg, #03f2d8, #169ef4, #7a61e9, #e15cc2) border-box;
+  box-shadow: 0 18px 40px rgb(0 0 0 / 0.28);
+}
+
+.spectral-pass-layer.back {
+  inset: 12% 18% 22% 8%;
+  opacity: 0.55;
+  transform: translate(-10px, 12px);
+  background:
+    linear-gradient(160deg, rgb(225 92 194 / 0.18), rgb(9 10 15 / 0.2)) padding-box,
+    linear-gradient(135deg, #e15cc2, #b05ed9) border-box;
+}
+
+.spectral-pass-layer.mid {
+  inset: 16% 14% 18% 12%;
+  opacity: 0.8;
+  transform: translate(-2px, 4px);
+  background:
+    linear-gradient(160deg, rgb(63 102 237 / 0.22), rgb(9 10 15 / 0.25)) padding-box,
+    linear-gradient(135deg, #3f66ed, #169ef4) border-box;
+}
+
+.spectral-pass-layer.front {
+  inset: 18% 8% 14% 18%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1rem 1.1rem;
+  background:
+    linear-gradient(165deg, rgb(245 247 250 / 0.14), rgb(9 10 15 / 0.35) 42%, rgb(3 242 216 / 0.12)) padding-box,
+    linear-gradient(128deg, #03f2d8, #02cfec 30%, #3f66ed 62%, #e15cc2) border-box;
+}
+
+.spectral-pass-mark {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: -0.04em;
+  color: var(--color-porcelain);
+}
+
+.spectral-pass-meta {
+  margin-top: 0.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+.spectral-pass.is-quiet .spectral-pass-layer {
+  background:
+    linear-gradient(#191c26, #191c26) padding-box,
+    linear-gradient(#272a35, #6d7382) border-box;
+  box-shadow: none;
+}
+
+.flow-beam {
+  stroke-dasharray: 10 14;
+  animation: flow 2.6s linear infinite;
+}
+
+.stage-panel {
+  border: 1px solid var(--color-line);
+  background: linear-gradient(180deg, rgb(25 28 38 / 0.92), rgb(9 10 15 / 0.92));
+  border-radius: 20px;
+}
+
+.cta-primary {
+  display: inline-flex;
+  height: 3rem;
+  align-items: center;
+  border-radius: 999px;
+  background: var(--color-porcelain);
+  padding-inline: 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 550;
+  color: var(--color-obsidian);
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.cta-primary:hover {
+  transform: translateY(-1px);
+  background: #ffffff;
+}
+
+.cta-secondary {
+  display: inline-flex;
+  height: 3rem;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  padding-inline: 1.25rem;
+  font-size: 0.95rem;
+  color: var(--color-porcelain);
+  transition: border-color 180ms ease, background 180ms ease;
+}
+
+.cta-secondary:hover {
+  border-color: var(--color-secondary);
+  background: rgb(255 255 255 / 0.03);
+}
+
+.crystal-gem {
+  width: 9rem;
+  height: 12rem;
+  background:
+    linear-gradient(160deg, rgb(3 242 216 / 0.95), rgb(22 158 244 / 0.7) 38%, rgb(122 97 233 / 0.85) 68%, rgb(225 92 194 / 0.75));
+  clip-path: polygon(50% 0%, 92% 22%, 78% 78%, 50% 100%, 22% 78%, 8% 22%);
+  filter: drop-shadow(0 18px 28px rgb(63 102 237 / 0.35));
+  position: relative;
+}
+
+.crystal-gem::after {
+  content: "";
+  position: absolute;
+  inset: 18% 34% 22% 30%;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.7), transparent 70%);
+  clip-path: polygon(40% 0, 100% 18%, 62% 100%, 0 40%);
+}
+
+@media (max-height: 640px) {
+  .hero-title {
+    font-size: clamp(2.15rem, 4.6vw, 3.1rem);
+  }
+  .hero-shell {
+    padding-top: 0.25rem;
+  }
+  .hero-canvas {
+    height: calc(100svh - 9.5rem) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-path,
+  .flow-beam,
+  .flow-line,
+  .crystal.pulse,
+  .cta-primary {
+    animation: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-D3jfb0Ew.js";import{t}from"./useNavigate-BVEi-EJt.js";var n=e(),r=()=>(0,n.jsx)(t,{to:`/console/activity`});export{r as component};

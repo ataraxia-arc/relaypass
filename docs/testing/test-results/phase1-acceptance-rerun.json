@@ -1,0 +1,20 @@
+{
+  "base": "http://127.0.0.1:8080",
+  "production": false,
+  "startedAt": "2026-12-04T13:52:59.307Z",
+  "finishedAt": "2026-12-04T13:54:21.277Z",
+  "scenarios": [
+    {
+      "id": "AT-11",
+      "title": "Responsive and visual quality",
+      "status": "PASS",
+      "notes": [
+        "Banner contrast ratio 8.55 (rgb(167, 170, 183) on rgb(9, 10, 15)).",
+        "Scene canvas=1 fallback=false. Captured 64 viewport screenshots. No horizontal overflow.",
+        "Focused pass card outline: solid."
+      ],
+      "console": [],
+      "error": null
+    }
+  ]
+}

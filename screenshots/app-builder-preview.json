@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "EtherPass",
+      "hasCanvas": false,
+      "bodyTextLen": 2389,
+      "bodyTextHash": "668d0540a1e6227c91893ed55f2967e2d314a6889d230be1b3d291a111117139",
+      "bodyTextPrefix": "Skip to content etherpass. Product How it works Integrations Dev",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "EtherPass",
+      "hasCanvas": false,
+      "bodyTextLen": 2311,
+      "bodyTextHash": "7722c9ac3480c7766095bf3b4969d828cdb7ee72db10eb7d4859710c266fe2bb",
+      "bodyTextPrefix": "Skip to content etherpass. PROGRAMMABLE MEMBERSHIP Access withou",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

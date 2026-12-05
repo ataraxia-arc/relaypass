@@ -1,0 +1,2217 @@
+# ETHERPASS — MASTER FRONTEND RESTORATION, CREATIVE ENGINEERING & PROFESSIONAL PRODUCT DESIGN
+
+## 1. Read this before touching the code
+
+Act as an elite creative developer, professional frontend engineer, senior digital product designer, creative director, brand identity designer, interaction designer, Three.js artist, motion designer, design systems engineer, and Web3 SaaS product specialist.
+
+I am extremely dissatisfied with the current frontend.
+
+The recent implementation has neglected the original creative direction.
+
+I have attached:
+
+- My original RelayPass — Electric Dream design specification.
+- A screen recording of the current EtherPass website.
+- Any previously supplied Electric Dream visual references available in this project.
+
+Read the original specification completely, including its component research, typography, 3D object requirements, responsive design system, motion direction, implementation workflow, and acceptance requirements.
+
+RelayPass was the former project name. The current brand is EtherPass.
+
+Apply the original creative direction to EtherPass.
+
+Do not interpret this task as another minor CSS refinement.
+
+Do not merely increase font sizes, add gradient backgrounds, adjust border radii, or introduce additional generic cards.
+
+The existing frontend requires a substantial creative reconstruction.
+
+The existing blockchain engine is functional. The frontend is the primary focus of this task.
+
+I expect a visibly different, intentionally designed, professional product experience.
+
+---
+
+# PART I — ORIGINAL DESIGN AUTHORITY
+
+## 2. Restore the original design philosophies
+
+The original direction combines three complementary design philosophies.
+
+### Electric Dream
+
+- Vibrant spectral gradients.
+- Fluid connectivity.
+- Iridescent materials.
+- Refined digital artwork.
+- Meaningful movement.
+- Recognizable visual identity.
+
+### Apple-inspired design
+
+- Optical precision.
+- Professional typography.
+- Careful kerning.
+- Intentional whitespace.
+- High-quality materials.
+- Intuitive interaction.
+- Strong visual hierarchy.
+
+### Arbitrum-inspired composition
+
+- Large editorial compositions.
+- Infrastructure-focused storytelling.
+- Prominent original illustrations.
+- Expressive visual rhythm.
+- Confident typography.
+- Genuine ecosystem presentation.
+
+These are the primary creative foundations.
+
+Do not replace them with generic dark SaaS templates.
+
+Minimalism does not mean the absence of creativity.
+
+Minimalism does not mean empty layouts, plain typography, invisible artwork, text-only navigation, or a lack of functionality.
+
+Minimalism means that every element has a purpose and is executed with exceptional precision.
+
+---
+
+## 3. Explicitly identify what went wrong
+
+Inspect the attached screen recording and reproduce the current website.
+
+The current problems include:
+
+- A generic ring-like 3D object that does not resemble the original programmable membership pass.
+- An excessively small and visually weak brand mark.
+- A predominantly black landing page with insufficient spectral visual identity.
+- Repetitive rectangular cards.
+- Large empty areas without meaningful composition.
+- Text-heavy infrastructure explanations.
+- Ecosystem names displayed as plain text instead of authentic logos.
+- Product showcases reduced to small navigation-like tiles.
+- A generic text-only sidebar.
+- An uninteresting disconnected Overview screen.
+- Integration pages resembling technical documentation tables.
+- Insufficient creative motion.
+- Weak visual differentiation between product sections.
+
+Investigate the apparent sidebar navigation inconsistency visible in the recording.
+
+The selected navigation item appears to change while the main content sometimes remains on Overview.
+
+Determine whether this is caused by:
+
+- Incorrect routing.
+- Active-state logic.
+- Nested route configuration.
+- Missing route outlets.
+- Broken navigation events.
+- Text selection interfering with navigation.
+- Hydration behavior.
+- Another actual cause.
+
+Do not assume the cause.
+
+Reproduce the problem in a browser and fix it if confirmed.
+
+Keep the previous CSS mask correction intact. Never apply an opacity mask to essential page content.
+
+---
+
+# PART II — PROTECT THE WORKING BLOCKCHAIN ENGINE
+
+## 4. Frontend transformation only
+
+The existing EtherPass blockchain infrastructure is deployed and functional.
+
+Preserve the following contracts.
+
+MembershipRegistry — Base Sepolia:
+
+0x0295EB5b01EccB010b784429a28d50E4260D61cA
+
+EtherPassCoordinator — Reactive Lasna:
+
+0x0295EB5b01EccB010b784429a28d50E4260D61cA
+
+AccessController — Ethereum Sepolia:
+
+0x3Ddf48999F26C7Da9caBC37658601ab6e90fB4c8
+
+EtherArcade — Ethereum Sepolia:
+
+0x241B6815a3A2d4746a736CB9c4bBF287DCd23144
+
+Preserve:
+
+- Generated contract ABIs.
+- Existing deployment manifest.
+- Existing verified contract addresses.
+- Reactive Omni integration.
+- Wallet integration.
+- Actual membership data.
+- Actual destination entitlement.
+- Actual crystal balances.
+- Account-specific state.
+- Existing transaction pipeline.
+- Existing security requirements.
+- Current operation-specific activation policies.
+
+The objective is to redesign the user experience around the existing functional engine.
+
+Do not redeploy smart contracts.
+
+Do not broadcast blockchain transactions.
+
+Do not perform another faucet conversion.
+
+Do not modify execution reserves.
+
+Do not request private keys.
+
+Do not change wallet delegation.
+
+Do not introduce mock blockchain behavior.
+
+Do not spend time repeating completed blockchain deployment verification unless a frontend regression specifically requires a relevant read-only check.
+
+Do not allow blockchain diagnostics to distract from the frontend design work.
+
+---
+
+# PART III — PROFESSIONAL DESIGN RESEARCH
+
+## 5. Mandatory reference website inspection
+
+Primary reference:
+
+https://arbitrum.io/
+
+Secondary references:
+
+https://www.apple.com/
+
+https://linear.app/
+
+https://stripe.com/
+
+https://vercel.com/
+
+https://base.org/
+
+Use browser automation, Playwright, or an equivalent available browser capability.
+
+Do not merely read their website source or descriptions.
+
+Open and visually inspect their actual websites.
+
+Capture screenshots at:
+
+- 1440 × 900.
+- 768 × 1024.
+- 390 × 844.
+
+For Arbitrum, specifically inspect:
+
+- Navigation composition.
+- Hero structure.
+- Heading typography.
+- Section dimensions.
+- Editorial layouts.
+- Illustration placement.
+- Visual rhythm.
+- Infrastructure storytelling.
+- Ecosystem presentation.
+- Color transitions.
+- Responsive adaptation.
+- Animation and scrolling behavior.
+
+For Apple, study:
+
+- Product material presentation.
+- Optical alignment.
+- Typography.
+- Product framing.
+- Lighting.
+- Image-led storytelling.
+- Interaction precision.
+
+For Linear and Vercel, study:
+
+- Application navigation.
+- Workspace density.
+- Sidebar organization.
+- Iconography.
+- Dialogs.
+- Tables.
+- Forms.
+- Developer experience.
+
+For Stripe, study:
+
+- Product storytelling.
+- Complex infrastructure made understandable.
+- Integration presentation.
+- Product illustrations.
+- Visual hierarchy.
+
+Do not copy their branding, proprietary illustrations, exact page layouts, or marketing text.
+
+Extract applicable design principles.
+
+Save the actual reference screenshots in:
+
+docs/design/reference/
+
+Record verified measurements separately from proposed EtherPass design decisions.
+
+If a reference cannot be accessed, state that limitation. Do not fabricate screenshots or measured styles.
+
+---
+
+## 6. Restore the original component research
+
+The original specification explicitly identified six component resources.
+
+Inspect their actual current component collections.
+
+### shadcn/ui
+
+https://ui.shadcn.com/
+
+Use it as the primary accessible functional component foundation.
+
+### beUI
+
+https://beui.dev/
+
+Investigate its polished motion and interactive components.
+
+### Rare UI
+
+https://rareui.com/
+
+Investigate distinctive visual interaction components.
+
+### Beautiful UI
+
+https://beautifului.dev/
+
+Investigate workflow visualization and technical interface components.
+
+### Transitions.dev
+
+https://transitions.dev/
+
+Investigate professionally authored micro-interactions.
+
+### Stageshow
+
+https://benji.org/stageshow
+
+Investigate its authored product illustration and demonstration capabilities.
+
+Stageshow is not a substitute for functional product components or real blockchain data.
+
+Do not simply mention these resources in a report.
+
+Actually inspect suitable components.
+
+Verify their:
+
+- Availability.
+- Licensing.
+- Cost.
+- Technical compatibility.
+- Accessibility.
+- Required dependencies.
+- Mobile behavior.
+- Integration quality.
+
+Do not purchase components or subscriptions.
+
+Do not add an entire competing component library merely to use one effect.
+
+Prefer selective, high-quality component adoption and adaptation.
+
+---
+
+## 7. Component implementation requirements
+
+Restore the original component shortlist.
+
+| Interface | Preferred direction | Alternative |
+|---|---|---|
+| Marketing navigation | shadcn Navigation Menu | Rare UI Gooey Nav |
+| Hero CTA | beUI animated CTA | Transitions Learn More Hover |
+| Membership pass | beUI Tilt Card | Transitions 3D Tilt |
+| Cross-chain visualization | Beautiful UI Flowchart | beUI Timeline |
+| Use cases | beUI Tabs | shadcn Carousel |
+| Checkout | shadcn Dialog | shadcn Drawer |
+| Activation progress | beUI Adaptive Stepper | Beautiful UI Task Rows |
+| My Passes | shadcn Card | beUI Wallet Card |
+| Ether Arcade | shadcn Tabs | beUI Action Swap |
+| Developer code | Accessible code block | Rare UI Code Block |
+| FAQ | shadcn Accordion | beUI Bouncy Accordion |
+| Footer CTA | shadcn Button | Transitions hover treatment |
+
+These are design candidates from the original specification, not guarantees that every named component is currently available.
+
+Verify each candidate before adoption.
+
+Use previously approved selections where recorded.
+
+Where approval is missing, use the preferred direction as the basis for a preview and identify any material substitution for review.
+
+Do not abandon the creative direction because a particular component is unavailable.
+
+Implement an original equivalent using the existing stack where appropriate.
+
+Do not render the entire website using default shadcn styles.
+
+The component library is a functional foundation, not the final EtherPass visual identity.
+
+---
+
+# PART IV — DESIGN SYSTEM
+
+## 8. Reconstruct style.md
+
+Create or revise the root-level style.md.
+
+Treat it as the definitive frontend design specification.
+
+Include:
+
+- Brand identity.
+- Color tokens.
+- Typography.
+- Spacing.
+- Layout grids.
+- Content widths.
+- Breakpoints.
+- Iconography.
+- Component variants.
+- Material references.
+- 3D object specifications.
+- Lighting.
+- Motion timings.
+- Navigation rules.
+- Interaction states.
+- Accessibility.
+- Performance requirements.
+- Visual acceptance requirements.
+
+Separate measured reference-site values from original EtherPass design decisions.
+
+Do not create a design document that the actual code ignores.
+
+Centralize the implemented design tokens.
+
+Every rebuilt page must follow the same design system.
+
+---
+
+## 9. Electric Dream palette
+
+Use the exact original Electric Dream colors.
+
+Electric Mint: #03F2D8
+
+Ion Cyan: #02CFEC
+
+Electric Blue: #169EF4
+
+Cobalt: #3F66ED
+
+Dream Violet: #7A61E9
+
+Orchid: #B05ED9
+
+Electric Pink: #E15CC2
+
+Neutral foundation:
+
+- Background: #090A0F.
+- Surface: #12141C.
+- Raised surface: #191C26.
+- Border: #272A35.
+- Primary text: #F5F7FA.
+- Secondary text: #A7AAB7.
+
+Maintain approximately:
+
+- 80% neutral surfaces.
+- 15% spectral color.
+- 5% high-intensity illumination.
+
+This distribution does not mean the entire website should look almost black.
+
+The signature artwork, membership passes, material reflections, selected feature illustrations, and key cross-chain visualizations should visibly express the complete spectral identity.
+
+Avoid:
+
+- Gradient text on every heading.
+- Neon borders around every element.
+- Excessive bloom.
+- Random glow effects.
+- Identical black cards.
+- Generic cyan-only branding.
+
+Use color as an intentional artistic medium.
+
+---
+
+## 10. Typography
+
+Follow the original Apple-inspired typography system.
+
+- SF Pro Display: major headlines.
+- SF Pro Text: body and interface.
+- SF Compact: compact interface elements.
+- SF Mono: addresses, code and technical information.
+- New York: occasional editorial statements.
+
+Use native system fonts where legitimately available.
+
+Use licensed alternatives such as Inter, Inter Tight, IBM Plex Mono, or Source Serif 4 where necessary.
+
+Do not redistribute unauthorized Apple font files.
+
+Apply optical typography, not merely font-family declarations.
+
+Desktop marketing:
+
+- Hero headline: approximately 88px at 1440px.
+- Section heading: approximately 56px.
+- Body: 16–20px.
+- Supporting text: 14–16px.
+
+Tablet:
+
+- Hero headline: approximately 64px.
+- Section heading: approximately 44px.
+
+Mobile:
+
+- Hero headline: approximately 44px.
+- Section heading: approximately 34px.
+- Body: approximately 16px.
+
+Application:
+
+- Page headings: approximately 28–36px.
+- Section headings: approximately 18–22px.
+- Navigation: approximately 14px.
+- Standard interface text: 14–16px.
+- Technical text: 12–14px.
+
+Use fluid type scales where beneficial.
+
+Maintain intentional tracking, line height, line breaks, and contrast.
+
+Do not make the app resemble oversized marketing typography.
+
+---
+
+## 11. Responsive grid
+
+Use the original design system as the baseline.
+
+| Property | Desktop | Tablet | Mobile |
+|---|---:|---:|---:|
+| Grid columns | 12 | 8 | 4 |
+| Page gutters | 64px | 32px | 20px |
+| Grid gap | 24px | 20px | 16px |
+| Marketing section spacing | 112px | 80px | 56px |
+
+These are design targets, not inflexible rules for every component.
+
+Use composition to determine appropriate section heights.
+
+Do not create large empty regions merely to satisfy fixed spacing values.
+
+Use separate density rules for the internal SaaS workspace.
+
+---
+
+# PART V — BRAND MARK AND SIGNATURE 3D OBJECT
+
+## 12. Fix the actual EtherPass symbol
+
+The logo must receive real design attention.
+
+Create a refined geometric master symbol derived from the existing EtherPass identity and the idea of connected access paths.
+
+Inspect the existing logo geometry.
+
+Correct:
+
+- Optical balance.
+- Unequal visual weight.
+- Incorrect bounding box.
+- Misaligned strokes.
+- Awkward negative space.
+- Incorrect baseline alignment.
+- Icon-to-wordmark spacing.
+- Inconsistent mobile and desktop sizing.
+
+The mark does not need to be mathematically mirror-symmetric if its identity requires asymmetry.
+
+However, it must appear intentional, balanced, and precise.
+
+Create consistent variants:
+
+- Horizontal wordmark.
+- Compact brand mark.
+- Monochrome mark.
+- Full-color mark.
+- Favicon.
+- Application icon.
+- Loading symbol.
+
+Use the lowercase wordmark:
+
+etherpass.
+
+The wordmark should be recognizable and confidently sized.
+
+Do not render a tiny brand mark hidden in the navigation.
+
+Use an SVG master for small interface placements.
+
+Do not use a continuously rendered Three.js scene for a navigation icon.
+
+Do not add a registered trademark symbol unless registration actually exists.
+
+---
+
+## 13. Replace the generic ring with The Ether Pass
+
+This requirement is critical.
+
+The current 3D object is not what the original specification requested.
+
+Do not substitute another glowing torus, orbital ring, sphere, portal, coin, or generic cryptocurrency object.
+
+Restore the original signature concept.
+
+**The Ether Pass.**
+
+An original, precision-engineered digital membership pass.
+
+It consists of three offset translucent layers:
+
+1. Origin membership ownership.
+2. Reactive autonomous coordination.
+3. Destination application permission.
+
+### Geometry
+
+- Precision-rounded rectangular pass.
+- Balanced width-to-height proportions.
+- Thin, visible metallic edges.
+- Consistent corner radii.
+- Three clearly distinguishable layers.
+- Carefully controlled spacing between layers.
+- Original geometric EtherPass identity.
+- Intentional optical symmetry.
+
+Use a card-like proportion close to 1.6:1 as an initial design target.
+
+Do not create a thick rectangular block.
+
+The object should feel refined, lightweight, futuristic, and physically convincing.
+
+### Materials
+
+- Iridescent translucent glass.
+- Satin titanium.
+- Spectral surface reflections.
+- Soft metallic edges.
+- Carefully controlled opacity.
+- Refined material roughness.
+- Physically convincing highlights.
+
+The complete Electric Dream spectrum should appear in the object.
+
+It should not resemble a flat cyan plastic card.
+
+### Lighting
+
+Create a professional studio-lighting setup:
+
+- Large soft key light.
+- Controlled fill light.
+- Cyan rim lighting.
+- Violet rim lighting.
+- Subtle environmental reflections.
+- Restrained bloom.
+- Clear separation from the background.
+
+Avoid overexposure.
+
+Avoid excessive glow that destroys the object geometry.
+
+### Camera
+
+Use a three-quarter perspective.
+
+The camera should reveal:
+
+- Front surface.
+- Thin metallic edges.
+- Distinct layer spacing.
+- Physical depth.
+- Reflections.
+- Internal spectral illumination.
+
+Frame the entire object.
+
+Do not crop it unintentionally.
+
+### Implementation
+
+Use:
+
+- Three.js.
+- React Three Fiber.
+- Drei.
+- React Three Postprocessing.
+
+Preserve the existing compatible stack.
+
+Use physically appropriate materials and original geometry.
+
+Do not introduce unnecessary heavy assets.
+
+Create an actual reference board and compare the final rendered object against the original specification.
+
+Do not finalize the object merely because a 3D canvas renders successfully.
+
+---
+
+## 14. Functional 3D interaction
+
+The signature object must respond meaningfully.
+
+Implement:
+
+- Subtle pointer-responsive rotation.
+- Touch-responsive movement.
+- Smooth spring-based return.
+- Restrained floating motion.
+- Layer separation and reconnection.
+- Controlled spectral illumination.
+
+The object should communicate cross-chain connectivity.
+
+During an explanatory architecture visualization, light may move between the three layers.
+
+During actual application usage, entitlement-related visual changes must correspond to real blockchain state.
+
+Possible actual state treatments:
+
+- Inactive: restrained neutral materials.
+- Synchronizing: controlled directional movement.
+- Active: connected illuminated layers.
+- Expired: desaturated graphite.
+
+Do not simulate a successful transaction.
+
+Do not display active entitlement because an animation finished.
+
+Use one optimized WebGL canvas for the signature landing-page object.
+
+Use lightweight CSS or static artwork for secondary membership cards.
+
+Provide:
+
+- Adaptive device pixel ratio.
+- Offscreen pausing.
+- Reduced-motion behavior.
+- Touch support.
+- Graceful WebGL fallback.
+
+---
+
+## 15. Visual quality review for the 3D object
+
+Evaluate the rendered object against these dimensions:
+
+- Shape accuracy.
+- Geometric balance.
+- Material realism.
+- Lighting quality.
+- Spectral color treatment.
+- Camera framing.
+- Interaction quality.
+- Desktop composition.
+- Mobile composition.
+- Performance.
+
+Use an independent visual reviewer if genuinely available.
+
+Otherwise perform an explicitly labeled self-review.
+
+Do not fabricate reviewer scores.
+
+Correct obvious deficiencies before presenting the result.
+
+The original design specification requested a review threshold of eight out of ten across the evaluated dimensions.
+
+Treat that as a quality target, not permission to invent numerical results.
+
+---
+
+# PART VI — RECONSTRUCT THE MARKETING WEBSITE
+
+## 16. Overall composition
+
+The landing page should be a sequence of visually authored scenes.
+
+Do not build another page composed of alternating black backgrounds and generic feature cards.
+
+Every section must have:
+
+- One primary message.
+- One intended visual focal point.
+- A deliberate layout.
+- A coherent relationship to the next section.
+
+Use an editorial rhythm.
+
+Alternate:
+
+- Large illustrations.
+- Product interfaces.
+- Concise copy.
+- Spectral artwork.
+- Infrastructure visualizations.
+- Clean negative space.
+
+The website should remain concise.
+
+Do not add excessive sections merely to make it appear more complete.
+
+---
+
+## 17. Marketing navigation
+
+Build a minimal, professional navigation.
+
+Recommended structure:
+
+etherpass. | Product | Developers | Launch app
+
+Additional Integrations navigation may be included if it remains visually balanced.
+
+Use approximately a 64–72px desktop header as an initial target.
+
+The logo should be visually prominent without being oversized.
+
+Use refined hover and active states.
+
+Provide an accessible mobile menu.
+
+Ensure that sticky navigation never covers section headings during anchor navigation.
+
+Set appropriate scroll offsets.
+
+All navigation links must work.
+
+---
+
+## 18. Hero — primary visual composition
+
+The desktop hero must use a carefully composed split layout.
+
+Suggested composition at 1440px:
+
+- Left content: five grid columns.
+- Right artwork: seven grid columns.
+- Shared optical vertical alignment.
+- Approximately 64px page gutters.
+
+### Headline
+
+Access without boundaries.
+
+Use large, confident, near-white typography.
+
+Avoid gradient text.
+
+Use intentional line breaks.
+
+### Supporting statement
+
+One membership. Connected applications. Autonomous access.
+
+Follow with at most one concise explanatory paragraph if required.
+
+### Actions
+
+Primary: Launch app.
+
+Secondary: How it works.
+
+Use professionally authored interaction states.
+
+Do not add several competing CTA buttons.
+
+### Hero artwork
+
+Use The Ether Pass.
+
+The artwork must dominate the right-side composition.
+
+It should appear as a premium product photographed in a futuristic studio.
+
+Integrate subtle spectral light and controlled background depth.
+
+Do not place the object inside an obvious generic rectangular canvas panel unless the visual composition genuinely benefits from it.
+
+The WebGL canvas background should integrate naturally with the surrounding hero.
+
+On mobile, restructure the content and artwork into an intentional vertical composition.
+
+The headline, CTA and complete signature object must remain readable and appropriately framed.
+
+Do not create an enormous empty hero area.
+
+---
+
+## 19. Ecosystem strip with authentic logos
+
+Replace the current text-only ecosystem row.
+
+Use authentic official logos for the technologies actually applicable to EtherPass:
+
+- Base.
+- Ethereum.
+- Reactive Network.
+- MetaMask.
+- ENS.
+
+Present these logos as visually balanced, professionally sized assets.
+
+Use official or appropriately licensed assets.
+
+Preserve their aspect ratios.
+
+Do not substitute generic circles containing first letters.
+
+Do not simply list project names as plain text.
+
+Use a restrained presentation that complements the Electric Dream palette.
+
+Suggested heading:
+
+Built with open blockchain infrastructure.
+
+Do not imply partnerships, sponsorships, certifications, endorsements, or commercial relationships that do not exist.
+
+---
+
+## 20. How it works — signature infrastructure illustration
+
+The original design requested an animated cross-chain synchronization experience.
+
+Restore it.
+
+Do not use three rectangular cards labeled Base, Reactive, Ethereum as the entire visualization.
+
+Create an original graphical composition.
+
+Visual structure:
+
+- Base membership origin on the left.
+- Reactive coordination layer in the center.
+- Ethereum application access on the right.
+
+Use recognizable network logos.
+
+Represent membership ownership as a spectral pass.
+
+Represent synchronization as a flowing path of light through connected layers.
+
+Represent destination authorization as a connected application access state.
+
+Create purposeful path animation.
+
+Use a subtle interactive explanation:
+
+- Selecting Base highlights ownership.
+- Selecting Reactive highlights autonomous event processing.
+- Selecting Ethereum highlights application permissions.
+
+Provide concise contextual information.
+
+This is an explanatory illustration, not a fake live transaction.
+
+It must not pretend that a real blockchain transaction is occurring when none is.
+
+On mobile, reorganize the composition vertically.
+
+Maintain readable labels and meaningful interaction.
+
+---
+
+## 21. Product capabilities — editorial presentation
+
+The current capabilities section is an arrangement of generic dark cards.
+
+Replace this with an original editorial composition.
+
+Feature the actual product capabilities:
+
+- Programmable membership.
+- Autonomous synchronization.
+- Contract-enforced access.
+- Developer integration.
+
+Use different visual treatments for each capability.
+
+Examples:
+
+Programmable membership:
+
+A large, beautifully rendered digital membership pass.
+
+Autonomous synchronization:
+
+A layered spectral path illustration with moving connections.
+
+Contract-enforced access:
+
+A genuine application access interface with permission details.
+
+Developer integration:
+
+An actual access-checking tool and concise code example.
+
+Do not use four identical icons inside four identical cards.
+
+Create meaningful variation in composition and scale.
+
+Retain a coherent visual language.
+
+---
+
+## 22. Interactive use cases
+
+Implement the original interactive use-case concept.
+
+Use a refined accessible tab component.
+
+Suggested categories:
+
+- Gaming.
+- Communities.
+- Creators.
+- Developers.
+
+Selecting a category should change the associated original artwork, explanation, and relevant product route.
+
+Do not display only a different paragraph inside the same empty panel.
+
+Each category should have its own visually meaningful presentation.
+
+Gaming should relate to actual Ether Arcade functionality.
+
+Other use cases must be accurately presented as potential applications of the authorization architecture unless actual integrations exist.
+
+Do not fabricate customers.
+
+Do not invent connected third-party applications.
+
+---
+
+## 23. Actual product showcase
+
+The current small tiles labeled Overview, Memberships, Passes, Arcade and Checker do not satisfy the original product-showcase requirement.
+
+Build a professionally authored product showcase.
+
+Use actual application components or accurate illustrations derived from those components.
+
+Showcase:
+
+- Membership exploration.
+- Digital membership ownership.
+- Cross-chain access state.
+- Ether Arcade.
+- Developer Access Checker.
+
+Use interactive product tabs or a meaningful segmented control.
+
+Create one visually prominent product stage.
+
+Switching tabs should change the actual product presentation.
+
+Provide a clear Open feature action.
+
+Use Stageshow-inspired authored interface illustrations where genuinely appropriate.
+
+Do not substitute illustrated interfaces for the real application.
+
+Do not fabricate account-specific data.
+
+When showing historical verified examples, label them as historical.
+
+When showing connected-wallet state, read actual blockchain data.
+
+The showcase must communicate the product's value visually.
+
+---
+
+## 24. Developer section
+
+Create a professionally composed developer section.
+
+Use a balanced split layout:
+
+Left:
+
+- Strong developer-focused heading.
+- Concise supporting statement.
+- Clear documentation CTA.
+- Actual access checker CTA.
+
+Right:
+
+- Beautifully styled syntax-highlighted code.
+- Real Solidity and TypeScript examples.
+- Working language tabs.
+- Working copy action.
+
+The examples must use the actual deployed contract interfaces.
+
+Do not invent an SDK, API endpoint, or API key.
+
+Ensure the section remains fully readable at every scroll position.
+
+Keep the previous mask defect fixed.
+
+Do not apply masks or opacity animations to the essential content container.
+
+---
+
+## 25. Closing and footer
+
+Create one confident final statement.
+
+Suggested:
+
+Build access that goes further.
+
+Use one original spectral composition related to the signature pass.
+
+The closing section may use the complete Electric Dream gradient, but it must not be the only expressive section on the website.
+
+Provide one primary CTA.
+
+Keep the footer concise.
+
+Include only actual links.
+
+Do not fabricate social accounts, partnerships, support addresses, legal documents, or company information.
+
+---
+
+# PART VII — RECONSTRUCT THE INTERNAL SAAS WORKSPACE
+
+## 26. Application design direction
+
+The actual application should be visually quieter than the marketing website.
+
+Use the original Apple-inspired interface philosophy.
+
+Aim for:
+
+- Strong optical alignment.
+- Refined interaction design.
+- Clear navigation.
+- Meaningful information density.
+- Carefully sized typography.
+- Functional whitespace.
+- Genuine product exploration.
+- Consistent iconography.
+- Real connected-wallet data.
+
+Do not make the workspace another marketing website.
+
+Do not create a large empty black canvas with one paragraph.
+
+Do not copy a default admin dashboard template.
+
+---
+
+## 27. Desktop navigation and application shell
+
+Build a professional sidebar.
+
+Suggested desktop width: 220–248px.
+
+Use a consistent icon system, such as the existing compatible Lucide icon library.
+
+Every navigation item should have an appropriate icon and clear active state.
+
+Suggested organization:
+
+Workspace:
+
+- Overview.
+- Explore.
+- My Passes.
+- Applications.
+
+Infrastructure:
+
+- Integrations.
+- Activity.
+- Studio.
+- Developers.
+
+Account:
+
+- Settings.
+
+Use an appropriately sized brand mark.
+
+Provide a collapsible sidebar where useful.
+
+Use meaningful section separation without excessive uppercase labels.
+
+The top bar should contain:
+
+- Contextual page heading or breadcrumb.
+- Compact network indicator.
+- Wallet/account button.
+- Relevant page action.
+
+Do not duplicate the same page heading unnecessarily.
+
+Maintain actual route synchronization.
+
+The active navigation state must always correspond to the currently displayed route.
+
+---
+
+## 28. Mobile navigation
+
+Create a mobile-native experience.
+
+Use:
+
+- Compact header.
+- Properly aligned brand mark.
+- Compact wallet button.
+- Accessible bottom navigation.
+- Secondary navigation drawer.
+
+Suggested bottom navigation:
+
+- Overview.
+- Explore.
+- Passes.
+- Apps.
+- More.
+
+Provide useful icons above or beside concise labels.
+
+Respect mobile safe-area insets.
+
+Do not squeeze nine navigation entries into a narrow horizontal bar.
+
+Ensure touch targets are comfortably sized.
+
+Do not make the mobile navigation consume unnecessary vertical space.
+
+---
+
+## 29. Overview — useful even before wallet connection
+
+The current disconnected Overview screen is not acceptable.
+
+Do not display one generic account panel surrounded by an empty page.
+
+A disconnected visitor should still be able to explore the actual product.
+
+Create a purposeful workspace introduction with:
+
+- A clear wallet connection action.
+- Actual featured Founders membership.
+- Actual available Ether Arcade application.
+- Supported infrastructure.
+- Useful developer access tools.
+
+Use attractive original artwork.
+
+Do not fabricate account statistics.
+
+Do not display invented resource balances.
+
+Keep private account-specific areas in genuine disconnected states.
+
+After connecting a wallet, display actual:
+
+- Membership ownership.
+- Active destination permissions.
+- Membership expiration.
+- Available application access.
+- Resource balances.
+- Relevant activity.
+
+Give these areas thoughtful visual hierarchy.
+
+The account workspace should feel useful rather than empty.
+
+---
+
+## 30. Explore — premium digital membership catalog
+
+Rebuild Explore completely.
+
+The current plain-text Founders listing is insufficient.
+
+Since only one actual membership currently exists, use a curated featured-product layout rather than an empty marketplace grid.
+
+### Main composition
+
+Create a visually prominent Founders membership pass.
+
+Use:
+
+- Original EtherPass geometry.
+- Spectral gradient artwork.
+- Metallic edges.
+- Subtle pointer-responsive tilt.
+- Tasteful reflected light.
+- Distinctive typography.
+
+### Actual product information
+
+Read:
+
+- Membership price.
+- Duration.
+- Origin network.
+- Ownership state.
+- Available application utility.
+- Current purchase availability.
+
+Use authentic Base and Ethereum logos.
+
+For existing members, provide:
+
+- View pass.
+- Open application.
+- Inspect access.
+
+For non-members, accurately communicate purchase availability.
+
+Do not add fictional passes merely to increase catalog size.
+
+Use additional useful space to explain actual membership utility and the connected application.
+
+Do not create empty filters, fake categories, or nonfunctional sorting controls.
+
+---
+
+## 31. Membership details
+
+Build a real premium product detail page.
+
+Use an editorial product composition:
+
+- Large digital pass artwork.
+- Clearly organized membership information.
+- Actual configured price.
+- Actual duration.
+- Supported network.
+- Actual benefits.
+- Connected application.
+- Relevant contextual action.
+
+Keep technical data in an expandable secondary panel.
+
+Provide actual explorer links.
+
+Do not let contract addresses dominate the primary product presentation.
+
+---
+
+## 32. My Passes
+
+Make the owned membership experience visually distinctive.
+
+Use a premium digital wallet-like presentation.
+
+Show actual memberships with:
+
+- Original pass artwork.
+- Ownership.
+- Validity.
+- Expiration.
+- Origin network.
+- Destination network.
+- Available permissions.
+- Application access.
+
+Use meaningful visual treatments for:
+
+- Active.
+- Synchronizing.
+- Expired.
+- Revoked.
+- Temporarily unavailable.
+
+Do not use animation to manufacture a membership state.
+
+For an account without memberships, create a polished empty state with a useful discovery action.
+
+Do not fabricate ownership.
+
+---
+
+## 33. Applications
+
+Create a visually designed application directory.
+
+Ether Arcade is currently the real connected application.
+
+Give it original application artwork and a polished presentation.
+
+Include:
+
+- Application identity.
+- Category.
+- Actual utility.
+- Required permission.
+- Supported network.
+- Current account access.
+- Launch action.
+
+Provide a legitimate developer integration path for additional applications.
+
+Do not add unrelated Web3 projects as EtherPass-enabled applications.
+
+Do not manufacture a large ecosystem using fake app cards.
+
+---
+
+## 34. Ether Arcade — actual creative application experience
+
+The current resource-counter interface is visually insufficient.
+
+Design Ether Arcade as a recognizable, premium digital experience.
+
+Create an original crystal visual.
+
+Creative direction:
+
+- Faceted translucent crystal.
+- Spectral cyan, blue and violet materials.
+- Controlled internal reflections.
+- Refined lighting.
+- Small interactive movements.
+- Original background composition.
+
+Use a prominent actual resource counter.
+
+Organize standard and premium actions using a refined tab, segmented control, or context-aware action component.
+
+The existing operation activation policy must remain authoritative.
+
+Do not unlock restricted operations without existing authorization.
+
+When a real transaction succeeds, animate the crystal experience in response to the actual confirmed blockchain result.
+
+Do not animate a fake balance increase.
+
+If generation is available:
+
+- Prepare real transaction.
+- Simulate.
+- Request wallet approval.
+- Track actual confirmation.
+- Refresh actual resource balance.
+
+If generation is restricted, present a concise availability state.
+
+Remove obsolete one-time demonstration wording wherever the policy no longer requires it.
+
+Do not let internal deployment terminology dominate the product.
+
+---
+
+# PART VIII — AUTHENTIC INTEGRATION ECOSYSTEM
+
+## 35. Fix the Integrations page completely
+
+The existing Integrations page resembles a text-based technical compatibility table.
+
+This does not satisfy my request.
+
+Reconstruct it as a visually designed integration directory.
+
+Use recognizable authentic brand logos.
+
+Organize the integrations into actual functional categories:
+
+- Wallets.
+- Networks.
+- Identity.
+- Applications.
+- Developer infrastructure.
+
+Use a responsive grid with carefully designed integration tiles where suitable.
+
+Each tile should contain:
+
+- Authentic logo.
+- Integration name.
+- Concise description.
+- Meaningful availability state.
+- Relevant actual action.
+
+Do not place a lengthy disclaimer inside every integration tile.
+
+Keep detailed compatibility information in secondary panels or integration details.
+
+Do not display fake Connected states.
+
+---
+
+## 36. Real wallet logos and wallet experience
+
+Use authentic assets for applicable wallet providers:
+
+- MetaMask.
+- Rabby.
+- Coinbase Wallet.
+- Rainbow.
+- Trust Wallet.
+
+Retrieve assets from official or appropriately licensed sources.
+
+Do not rely exclusively on EIP-6963 runtime icon announcements to make the integration directory visually complete.
+
+Use approved static brand assets for informational listings where legitimate.
+
+Actual Connect actions must correspond to real available providers or configured connectors.
+
+Maintain EIP-6963 discovery.
+
+Create a premium wallet selection dialog.
+
+Show:
+
+- Wallet logo.
+- Wallet name.
+- Actual availability.
+- Current connected state.
+
+Provide useful installation or official documentation links where a wallet is unavailable.
+
+Do not imply that a wallet has been independently tested merely because its provider can be discovered.
+
+WalletConnect requires real configuration.
+
+Do not fabricate a project ID.
+
+---
+
+## 37. Authentic network presentation
+
+Use official logos for relevant networks.
+
+Include current deployed infrastructure:
+
+- Base.
+- Reactive Network.
+- Ethereum.
+
+Additional supported networks may be displayed in a separate network compatibility directory.
+
+Distinguish:
+
+- EtherPass deployed network.
+- Reactive-supported network.
+- Wallet-supported network.
+
+Do not present an undeployed mainnet as an active EtherPass membership environment.
+
+Do not fill the primary integration view with rows labeled Not deployed.
+
+Show the actual working infrastructure first.
+
+Provide secondary exploration for broader network compatibility.
+
+Actions may include:
+
+- Switch network.
+- Open explorer.
+- View deployment.
+- Read integration documentation.
+
+All actions must be functional.
+
+---
+
+## 38. ENS, developers and external integrations
+
+Preserve actual ENS resolution.
+
+Use it to improve account presentation when verified.
+
+Create a polished identity presentation.
+
+Preserve real developer integrations through:
+
+- AccessController.
+- MembershipRegistry.
+- Actual ABI files.
+- Solidity integration examples.
+- TypeScript integration examples.
+
+Investigate additional relevant no-cost integrations only where meaningful functionality can actually be implemented.
+
+Do not add recognizable Web3 project logos simply to make the website appear popular.
+
+Do not claim integrations with Safe, Uniswap, OpenSea, Aave, Chainlink, or other protocols unless genuine implementation exists.
+
+Do not imply partnerships.
+
+---
+
+# PART IX — PROFESSIONAL FUNCTIONAL INTERFACES
+
+## 39. Studio
+
+Reconstruct Studio as a professional issuer workspace.
+
+Use actual supported data and administration capabilities.
+
+Create a useful composition containing:
+
+- Existing membership product.
+- Actual product configuration.
+- Actual issuer identity.
+- Actual proceeds where supported.
+- Member lookup.
+- Destination access inspection.
+- Relevant administration.
+
+Use professionally styled forms and functional data tables.
+
+Do not fabricate:
+
+- Organizations.
+- Teams.
+- Revenue statistics.
+- Billing plans.
+- Member counts.
+- Commercial subscriptions.
+- Arbitrary membership publication.
+
+If an operation remains restricted, communicate that through a concise contextual state.
+
+Keep the real existing contract authorization intact.
+
+---
+
+## 40. Developers
+
+Create a genuinely useful developer workspace.
+
+Use a polished documentation layout with clear navigation.
+
+Include:
+
+- Access Checker.
+- Membership Inspector.
+- Contract Registry.
+- ABI access.
+- Solidity examples.
+- TypeScript examples.
+- Actual supported networks.
+- Integration instructions.
+
+The Access Checker should be a professionally designed interactive tool, not merely a plain input and result paragraph.
+
+Provide:
+
+- Validated wallet address input.
+- Supported permission selection where meaningful.
+- Actual contract query.
+- Readable authorization result.
+- Relevant expiration or version.
+- Useful copy action.
+- Explorer reference.
+
+The tool must perform actual read-only blockchain queries.
+
+Do not fabricate responses.
+
+---
+
+## 41. Activity
+
+Build an actual account activity interface.
+
+Use verified available blockchain events.
+
+Create a professionally styled timeline or table.
+
+Include:
+
+- Operation.
+- Relevant network logo.
+- Actual status.
+- Actual timestamp.
+- Actual transaction reference.
+- Explorer link.
+
+Use real filters only where supported.
+
+Do not fabricate historical activity.
+
+Create meaningful loading, empty and unavailable states.
+
+---
+
+## 42. Settings
+
+Build a refined settings experience.
+
+Group real settings into meaningful sections:
+
+- Connected wallet.
+- Network.
+- Appearance, if supported.
+- Accessibility.
+- Account-related preferences.
+- Relevant application information.
+
+Do not add fake toggles.
+
+Do not reintroduce public demo mode.
+
+Every setting must have an actual implemented effect.
+
+---
+
+# PART X — CREATIVE MOTION AND MICRO-INTERACTIONS
+
+## 43. Implement the original motion system
+
+Use the original motion timings as design targets:
+
+- Hover interactions: 160–220ms.
+- Modal transitions: 240–320ms.
+- Section reveals: 450–650ms.
+
+Use carefully selected easing and spring behavior.
+
+Implement meaningful motion through:
+
+- Animated navigation.
+- Refined CTA interaction.
+- Digital pass tilt.
+- Pointer-responsive material reflections.
+- Cross-chain path animation.
+- Product tab transitions.
+- Wallet dialog transitions.
+- Expandable technical details.
+- Actual transaction state transitions.
+
+Do not animate every component.
+
+Do not use scroll animations that make content disappear.
+
+Do not introduce unnecessary artificial waiting.
+
+Use transform and opacity carefully.
+
+Essential content must remain visible if motion initialization fails.
+
+Respect reduced-motion preferences.
+
+---
+
+## 44. Functional animation states
+
+Where blockchain operations are represented, animation must communicate actual state.
+
+Correctly distinguish:
+
+- Disconnected.
+- Awaiting wallet approval.
+- Transaction pending.
+- Origin confirmed.
+- Synchronizing.
+- Destination active.
+- Expired.
+- Revoked.
+- Failed.
+- Verification unavailable.
+
+Never animate destination activation before the actual destination entitlement is confirmed.
+
+Never use a countdown timer as proof of synchronization.
+
+Decorative explanatory animations must remain distinct from real transaction state.
+
+---
+
+# PART XI — COMPONENT ENGINEERING
+
+## 45. Preserve the current stack
+
+Inspect the actual installed stack.
+
+The project currently uses an existing React and TypeScript architecture with a compatible TanStack React Start server application.
+
+Preserve that architecture.
+
+The original design specification mentioned Vite, Tailwind, wagmi and viem as preferred technologies.
+
+Use the actual existing compatible infrastructure rather than migrating the whole project unnecessarily.
+
+Preserve:
+
+- Existing routing.
+- Existing wallet integration.
+- Existing blockchain services.
+- Existing query infrastructure.
+- Existing production server build.
+- Existing deployment configuration.
+
+Introduce design dependencies selectively.
+
+Avoid unnecessary framework migration.
+
+---
+
+## 46. Create reusable design components
+
+Organize the new frontend around a coherent design system.
+
+Implement reusable components corresponding to the actual architecture.
+
+Examples:
+
+- BrandMark.
+- EtherPassWordmark.
+- SpectralPass.
+- PassArtwork.
+- SignaturePassScene.
+- NetworkLogo.
+- WalletLogo.
+- WalletSelector.
+- WorkspaceSidebar.
+- MobileNavigation.
+- ProductShowcase.
+- CrossChainFlow.
+- IntegrationTile.
+- MembershipCard.
+- PermissionStatus.
+- ApplicationCard.
+- CrystalScene.
+- AccessChecker.
+- MembershipInspector.
+- ActivityRow.
+- EmptyState.
+- CodePanel.
+- TransactionDialog.
+
+These are suggested component responsibilities, not mandatory filenames.
+
+Avoid redundant abstractions.
+
+Use centralized design tokens.
+
+Maintain strict TypeScript types.
+
+Do not create incompatible competing component styles.
+
+---
+
+## 47. Design real interface states
+
+Every important component must have intentionally designed states.
+
+Include where appropriate:
+
+- Default.
+- Hover.
+- Focus.
+- Pressed.
+- Disabled.
+- Loading.
+- Empty.
+- Disconnected.
+- Connected.
+- Error.
+- Success.
+
+A disconnected wallet should not make the entire application visually empty.
+
+A loading state should not use fake data.
+
+A disabled action should communicate its actual availability.
+
+Do not disguise disabled functionality as a working button.
+
+---
+
+# PART XII — MANDATORY VISUAL VERIFICATION
+
+## 48. Capture before screenshots
+
+Before modifying the frontend, capture the current actual website.
+
+Save screenshots of:
+
+- Landing page.
+- Hero.
+- Ecosystem presentation.
+- Cross-chain visualization.
+- Product showcase.
+- Developer section.
+- Overview.
+- Explore.
+- My Passes.
+- Applications.
+- Ether Arcade.
+- Integrations.
+- Activity.
+- Studio.
+- Developers.
+- Settings.
+- Wallet selector.
+
+Use desktop and mobile viewports.
+
+These screenshots establish the baseline.
+
+Do not overwrite them with the final version.
+
+---
+
+## 49. Build section by section
+
+Follow this implementation sequence.
+
+Stage 1:
+
+- Restore design tokens.
+- Restore typography.
+- Refine brand geometry.
+- Complete actual reference research.
+- Inspect component resources.
+
+Stage 2:
+
+- Create the signature Ether Pass.
+- Complete material and lighting design.
+- Establish desktop and mobile hero compositions.
+
+Stage 3:
+
+- Build the marketing navigation.
+- Build ecosystem presentation.
+- Build cross-chain visualization.
+- Build editorial capabilities.
+- Build interactive use cases.
+- Build actual product showcase.
+- Build developer section.
+- Build final CTA and footer.
+
+Stage 4:
+
+- Build the application shell.
+- Build desktop sidebar.
+- Build mobile navigation.
+- Correct route behavior.
+
+Stage 5:
+
+- Reconstruct Overview.
+- Reconstruct Explore.
+- Reconstruct membership details.
+- Reconstruct My Passes.
+- Reconstruct Applications.
+- Reconstruct Ether Arcade.
+
+Stage 6:
+
+- Reconstruct Integrations.
+- Improve wallet selection.
+- Reconstruct Studio.
+- Improve Activity.
+- Improve Developers.
+- Improve Settings.
+
+Stage 7:
+
+- Complete motion.
+- Complete accessibility.
+- Complete responsive verification.
+- Run regression tests.
+- Prepare production build.
+
+Do not randomly modify every page at once without visual direction.
+
+Inspect each completed stage.
+
+Correct visual inconsistencies before proceeding.
+
+---
+
+## 50. Mandatory viewport testing
+
+Inspect the website at:
+
+- 320 × 640.
+- 360 × 800.
+- 390 × 844.
+- 414 × 896.
+- 768 × 1024.
+- 1024 × 768.
+- 1086 × 494, matching the latest recording.
+- 1280 × 800.
+- 1440 × 900.
+- 1920 × 1080.
+
+The 1086 × 494 viewport is particularly important because the latest recording shows a short desktop viewport.
+
+Verify:
+
+- Header alignment.
+- Logo geometry.
+- Hero composition.
+- Complete 3D object framing.
+- Section readability.
+- Appropriate visual density.
+- Navigation behavior.
+- Application scrolling.
+- Sidebar behavior.
+- Mobile bottom navigation.
+- Modal behavior.
+- Code panel behavior.
+- Logo asset alignment.
+- Long-address wrapping.
+- No horizontal page overflow.
+
+Use actual browser screenshots.
+
+Do not assume responsive design is successful merely because Tailwind breakpoint classes exist.
+
+---
+
+## 51. Mandatory route verification
+
+Open every navigation route directly.
+
+Then navigate to it through the actual interface.
+
+Verify that:
+
+- The URL changes correctly.
+- The active navigation item changes correctly.
+- The correct page content appears.
+- Direct navigation works.
+- Refresh works.
+- Back and forward navigation work.
+- Wallet state remains consistent where appropriate.
+
+Specifically reproduce the apparent Overview navigation inconsistency from the attached recording.
+
+Do not mark navigation verified by checking only HTTP response status.
+
+Assert that the rendered route content matches the intended page.
+
+---
+
+## 52. Mandatory visual self-review
+
+After building the website, inspect the actual screenshots.
+
+Evaluate:
+
+- Brand presence.
+- Originality.
+- Typography.
+- Composition.
+- Spectral identity.
+- 3D material quality.
+- Illustration quality.
+- Information hierarchy.
+- Interaction quality.
+- Application density.
+- Mobile experience.
+- Logo presentation.
+- Integration presentation.
+
+Ask the following:
+
+Does the hero actually communicate premium infrastructure?
+
+Does the signature object resemble the original three-layer Ether Pass?
+
+Does the website visibly express Electric Dream beyond cyan buttons?
+
+Does each landing section have a meaningful original visual?
+
+Does the application look professionally designed rather than generated from plain components?
+
+Are disconnected states useful rather than empty?
+
+Are the integration logos recognizable and visually consistent?
+
+Does the product retain actual functionality?
+
+If the answer is no, correct the relevant implementation.
+
+Do not automatically declare the design excellent.
+
+Do not use test counts as a substitute for visual quality.
+
+---
+
+## 53. Before-and-after evidence
+
+Save the final screenshots in:
+
+docs/design/after/
+
+Provide direct comparisons for:
+
+- Hero.
+- Logo.
+- Signature 3D object.
+- Ecosystem presentation.
+- Cross-chain visualization.
+- Product showcase.
+- Overview.
+- Explore.
+- Ether Arcade.
+- Integrations.
+- Mobile application.
+
+Provide screenshots that show the actual running application.
+
+Do not use generated mockup images as proof that the frontend implementation exists.
+
+If a feature is shown in an illustration rather than the implemented application, clearly identify it.
+
+The before-and-after result must demonstrate substantial creative improvement.
+
+---
+
+# PART XIII — FINAL ACCEPTANCE REQUIREMENTS
+
+## 54. Non-negotiable visual acceptance
+
+Do not declare this task complete unless the following are satisfied.
+
+- The signature 3D object is a recognizable three-layer Ether Pass, not a generic ring.
+- The brand mark is optically balanced and consistent.
+- The Electric Dream spectral palette is visibly expressed through original artwork.
+- The landing page uses distinct editorial compositions.
+- The ecosystem presents authentic logos.
+- Cross-chain synchronization has a real graphical explanation.
+- Product showcases are visually meaningful and interactive.
+- The internal workspace has professional navigation and layout.
+- Overview is useful even before wallet connection.
+- Explore contains a genuinely designed membership presentation.
+- Ether Arcade has an original visual identity.
+- Integrations is a real designed directory rather than a text table.
+- Desktop and mobile layouts are intentionally composed.
+- Essential content remains readable during scrolling.
+- Actual route navigation works.
+
+---
+
+## 55. Functional acceptance
+
+Verify:
+
+- Actual wallet connection.
+- Actual wallet provider discovery.
+- Actual ENS identity resolution.
+- Actual membership discovery.
+- Actual membership reads.
+- Actual destination access reads.
+- Actual resource balances.
+- Actual developer access checks.
+- Actual membership inspection.
+- Actual supported activity.
+- Actual explorer navigation.
+- Existing operation-specific authorization.
+- No mock public data.
+- No fictional integrations.
+- No unauthorized transactions.
+- No smart contract deployment changes.
+
+Run relevant regression tests.
+
+Verify the actual production build.
+
+Do not claim untested functionality is operational.
+
+---
+
+## 56. Final deliverables
+
+Provide:
+
+1. Updated working EtherPass preview.
+2. Refined original brand mark.
+3. Actual rendered three-layer Ether Pass.
+4. Revised style.md.
+5. Real reference-site screenshots.
+6. Actual component research and adopted component list.
+7. Before-and-after desktop screenshots.
+8. Before-and-after mobile screenshots.
+9. Actual implemented interactive components.
+10. Actual route verification results.
+11. Relevant regression test results.
+12. Production build result.
+13. Remaining design limitations requiring review.
+
+The primary deliverable is the actual website.
+
+Do not spend most of your response describing engineering achievements while presenting another visually underdeveloped frontend.
+
+---
+
+## 57. Final instruction
+
+Stop making minor cosmetic adjustments to the existing generic interface.
+
+Restore the original creative specification.
+
+Actually use the reference research, original component shortlist, Electric Dream visual system, Apple-inspired typography, Arbitrum-inspired editorial composition, original three-layer membership pass, and professional interaction design.
+
+I want the difference to be immediately noticeable when I open the website.
+
+I want authentic artwork, meaningful visual storytelling, real logos, polished components, sophisticated materials, precise typography, strong compositions, and genuine interaction.
+
+I want an actual product experience, not another explanation of a product.
+
+Preserve the working EtherPass blockchain engine.
+
+Reconstruct the creative frontend around it.
+
+The original design direction remains the authority.
+
+Do not substitute your own generic SaaS template.
+
+Begin implementation now, and do not consider the frontend complete until you have inspected the actual rendered results.

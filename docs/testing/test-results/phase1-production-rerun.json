@@ -1,0 +1,25 @@
+{
+  "base": "http://127.0.0.1:8081",
+  "production": true,
+  "startedAt": "2026-12-04T14:19:09.215Z",
+  "finishedAt": "2026-12-04T14:19:35.333Z",
+  "scenarios": [
+    {
+      "id": "AT-10",
+      "title": "Navigation and interactions",
+      "status": "PASS",
+      "notes": [
+        "Direct routes, including an unknown path, rendered.",
+        "Search, category, origin filter, and browser history work.",
+        "Builder validation, save, demo publish, and export work. Publish did not claim a deployment.",
+        "Copy, arcade launch, and demo reset dialog work.",
+        "Landing simulation did not create or erase saved memberships.",
+        "Mobile navigation and reduced motion both render."
+      ],
+      "console": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "error": null
+    }
+  ]
+}
