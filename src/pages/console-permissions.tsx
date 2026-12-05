@@ -14,7 +14,7 @@ export function PermissionsPage() {
         <div><dt className="text-secondary">Membership</dt><dd className="mt-1">Founders, pass id 1</dd></div>
         <div><dt className="text-secondary">Method</dt><dd className="mt-1 font-mono text-xs">hasAccess(address,uint256,bytes32)</dd></div>
         <div><dt className="text-secondary">Controller</dt><dd className="mt-1 break-all font-mono text-xs">{publicDeployment.controller.address}</dd></div>
-        <div><dt className="text-secondary">Consumer</dt><dd className="mt-1">Ether Arcade generatePremium</dd></div>
+        <div><dt className="text-secondary">Consumer</dt><dd className="mt-1">Relay Arcade generatePremium</dd></div>
       </dl>
       <div className="mt-6 flex flex-wrap gap-3">
         <button

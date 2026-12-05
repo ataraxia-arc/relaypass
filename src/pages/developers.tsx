@@ -13,7 +13,7 @@ import type { Address } from "../domain/config";
 const INTERFACE = `function enterPremium(address member, uint256 passId) external {
     require(
         accessController.hasAccess(member, passId, PREMIUM_GENERATION),
-        "EtherPass: access denied"
+        "RelayPass: access denied"
     );
 }`;
 
@@ -26,7 +26,7 @@ export function DevelopersPage() {
       <p className="text-sm text-secondary">Developers</p>
       <h1 className="mt-2 font-display text-3xl md:text-4xl">Check access in the destination contract.</h1>
       <p className="mt-4 text-secondary">
-        EtherPass records a membership on Base Sepolia. Reactive Omni requests the entitlement on Ethereum Sepolia. An application calls AccessController. The website cannot grant that permission.
+        RelayPass records a membership on Base Sepolia. Reactive Omni requests the entitlement on Ethereum Sepolia. An application calls AccessController. The website cannot grant that permission.
       </p>
 
       <h2 className="mt-10 font-display text-3xl">Integration</h2>
@@ -49,7 +49,7 @@ export function DevelopersPage() {
         <Row label="Origin" value={publicDeployment.registry.address} />
         <Row label="Coordinator" value={publicDeployment.coordinator.address} />
         <Row label="Access controller" value={publicDeployment.controller.address} />
-        <Row label="Ether Arcade" value={publicDeployment.arcade.address} />
+        <Row label="Relay Arcade" value={publicDeployment.arcade.address} />
         <Row label="Contracts" value="deployed" />
         <Row label="Subscription record" value={publicDeployment.subscriptionStatus} />
         <Row label="Funding record" value={publicDeployment.fundingVerified ? "recorded" : "unverified"} />
@@ -157,7 +157,7 @@ function AccessCheck() {
 }
 
 function ReserveRead() {
-  const [text, setText] = useState("Reserves are held by the Reactive system contract and the callback proxy, not by the EtherPass contracts themselves.");
+  const [text, setText] = useState("Reserves are held by the Reactive system contract and the callback proxy, not by the RelayPass contracts themselves.");
   return (
     <div className="mt-8">
       <h2 className="font-display text-3xl">Operational reserves</h2>

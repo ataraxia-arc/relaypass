@@ -10,14 +10,14 @@ const WALLETS: Array<{ name: string; logo: LogoName; state: string; detail: stri
   { name: "Rabby", logo: "rabby", state: "Available when injected", detail: "Shown when the browser announces it. Not treated as connected until selected.", href: "https://rabby.io/" },
   { name: "Coinbase Wallet", logo: "coinbase", state: "Available when injected", detail: "Uses the same discovery path. A separate Coinbase SDK is not bundled.", href: "https://www.coinbase.com/wallet" },
   { name: "Rainbow", logo: "rainbow", state: "Available when injected", detail: "Shown when the extension announces itself.", href: "https://rainbow.me/" },
-  { name: "Trust Wallet", logo: "trust", state: "Available when injected", detail: "Open EtherPass in the wallet browser. There is no unverified deep link.", href: "https://trustwallet.com/" },
+  { name: "Trust Wallet", logo: "trust", state: "Available when injected", detail: "Open RelayPass in the wallet browser. There is no unverified deep link.", href: "https://trustwallet.com/" },
   { name: "WalletConnect", logo: "walletconnect", state: "Configuration required", detail: "A WalletConnect project ID is not configured, so the connector is not advertised as ready.", href: "https://walletconnect.com/" },
 ];
 
 const DEPLOYED = [
   { name: "Base", logo: "base" as const, role: "Origin", chain: "Base Sepolia", note: "MembershipRegistry records ownership." },
   { name: "Reactive", logo: "reactive" as const, role: "Coordination", chain: "Reactive Lasna", note: "Omni is intended to carry the membership event." },
-  { name: "Ethereum", logo: "ethereum" as const, role: "Destination", chain: "Ethereum Sepolia", note: "AccessController and Ether Arcade enforce permission." },
+  { name: "Ethereum", logo: "ethereum" as const, role: "Destination", chain: "Ethereum Sepolia", note: "AccessController and Relay Arcade enforce permission." },
 ];
 
 function switchTarget(chainId: number): 1 | 8453 | 84532 | 11155111 | null {
@@ -30,7 +30,7 @@ export function IntegrationsPage() {
   const deployed = NETWORKS.filter((network) => network.etherpass === "deployed");
   const broader = NETWORKS.filter((network) => network.etherpass !== "deployed");
   return (
-    <Page title="Integrations" lede="The wallets, networks, and identity tools EtherPass can actually use. A logo is not a partnership.">
+    <Page title="Integrations" lede="The wallets, networks, and identity tools RelayPass can actually use. A logo is not a partnership.">
       <section>
         <h2 className="font-display text-2xl">Working route</h2>
         <div className="mt-4 grid gap-4 lg:grid-cols-3">
@@ -97,12 +97,12 @@ export function IntegrationsPage() {
 
       <details className="mt-10">
         <summary className="cursor-pointer text-sm text-secondary">Broader network compatibility</summary>
-        <p className="mt-3 max-w-2xl text-sm text-secondary">Reactive lists additional chains. EtherPass is not deployed there. These rows are compatibility context, not live membership environments.</p>
+        <p className="mt-3 max-w-2xl text-sm text-secondary">Reactive lists additional chains. RelayPass is not deployed there. These rows are compatibility context, not live membership environments.</p>
         <ul className="mt-4 divide-y divide-line">
           {broader.map((network) => (
             <li key={network.chainId} className="flex flex-wrap items-center justify-between gap-2 py-3 text-sm">
               <span>{network.name}</span>
-              <span className="text-secondary">Not deployed · {network.environment} · not an EtherPass deployment</span>
+              <span className="text-secondary">Not deployed · {network.environment} · not an RelayPass deployment</span>
               {network.explorer ? <a className="text-porcelain" href={network.explorer} target="_blank" rel="noreferrer">Explorer</a> : null}
             </li>
           ))}
@@ -117,7 +117,7 @@ export function IntegrationsPage() {
         </article>
         <article className="stage-panel p-5">
           <h2 className="font-display text-2xl">Applications</h2>
-          <p className="mt-2 text-sm text-secondary">Ether Arcade is the only connected application. Other categories are integration targets, not live products. Safe-specific flows are not implemented.</p>
+          <p className="mt-2 text-sm text-secondary">Relay Arcade is the only connected application. Other categories are integration targets, not live products. Safe-specific flows are not implemented.</p>
         </article>
       </section>
     </Page>

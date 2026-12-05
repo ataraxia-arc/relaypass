@@ -24,10 +24,10 @@ export function Wordmark({
   compact?: boolean;
 }) {
   return (
-    <Link to={to} className={cn("inline-flex items-center gap-2.5 text-porcelain", className)} aria-label="etherpass home">
+    <Link to={to} className={cn("inline-flex items-center gap-2.5 text-porcelain", className)} aria-label="relaypass home">
       <Mark className={compact ? "size-8 shrink-0" : "size-10 shrink-0"} />
       <span className={cn("font-display tracking-tight", compact ? "text-lg" : "text-[1.35rem]")}>
-        etherpass<span className="text-mint">.</span>
+        relaypass<span className="text-mint">.</span>
       </span>
     </Link>
   );

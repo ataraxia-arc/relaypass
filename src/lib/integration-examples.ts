@@ -12,7 +12,7 @@ uint256 constant FOUNDERS = 1;
 bytes32 constant PREMIUM = ${PREMIUM_GENERATION_ID};
 
 function enterPremium() external {
-    require(ACCESS.hasAccess(msg.sender, FOUNDERS, PREMIUM), "EtherPass: access denied");
+    require(ACCESS.hasAccess(msg.sender, FOUNDERS, PREMIUM), "RelayPass: access denied");
 }`;
 
 export const TYPESCRIPT_EXAMPLE = `import { createPublicClient, http } from "viem";

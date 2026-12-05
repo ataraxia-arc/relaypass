@@ -8,7 +8,7 @@ function PassFallback() {
         <span className="spectral-pass-layer back" />
         <span className="spectral-pass-layer mid" />
         <span className="spectral-pass-layer front">
-          <span className="spectral-pass-mark">etherpass.</span>
+          <span className="spectral-pass-mark">relaypass.</span>
           <span className="spectral-pass-meta">Origin · Reactive · Destination</span>
         </span>
       </div>
@@ -37,7 +37,7 @@ export function HeroCanvas({ visual = "available" }: { visual?: PassVisual }) {
   const host = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(true);
   const [reduced, setReduced] = useState(false);
-  const [Scene, setScene] = useState<typeof import("./ether-pass-scene").EtherPassScene | null>(null);
+  const [Scene, setScene] = useState<typeof import("./ether-pass-scene").RelayPassScene | null>(null);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
@@ -64,7 +64,7 @@ export function HeroCanvas({ visual = "available" }: { visual?: PassVisual }) {
     else {
       import("./ether-pass-scene")
         .then((mod) => {
-          if (!cancelled) setScene(() => mod.EtherPassScene);
+          if (!cancelled) setScene(() => mod.RelayPassScene);
         })
         .catch(() => {
           if (!cancelled) setFailed(true);

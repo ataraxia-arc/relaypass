@@ -57,7 +57,7 @@ export function ArcadePage() {
 
   if (readLocalRuntime()) {
     return (
-      <Page title="Ether Arcade" lede="Local integration. These balances come from the destination contract.">
+      <Page title="Relay Arcade" lede="Local integration. These balances come from the destination contract.">
         <p className="text-sm text-secondary" role="status">{message}</p>
         <p className="mt-4 font-display text-6xl" data-testid="crystal-balance">{chainBalance ?? "—"}</p>
         <div className="mt-6 flex flex-wrap gap-3">
@@ -70,8 +70,8 @@ export function ArcadePage() {
 
   if (!pub.configured) {
     return (
-      <Page title="Ether Arcade">
-        <Notice title="Ether Arcade is not configured.">The destination contract address is unset, so this page will not invent a balance.</Notice>
+      <Page title="Relay Arcade">
+        <Notice title="Relay Arcade is not configured.">The destination contract address is unset, so this page will not invent a balance.</Notice>
       </Page>
     );
   }
@@ -122,7 +122,7 @@ export function ArcadePage() {
   };
 
   return (
-    <Page title="Reference application" lede="A destination application demonstrating EtherPass-enforced premium access.">
+    <Page title="Relay Arcade" lede="A reference integration. Premium generation is enforced by AccessController. The deployed contract is EtherArcade.">
       <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
       <div>
       {!actor.address ? (

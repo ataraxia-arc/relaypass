@@ -99,7 +99,7 @@ export const PERMISSIONS: PermissionDefinition[] = [
     applicationId: ARCADE_APP_ID,
     destinationChainId: ETH_SEPOLIA_ID,
     name: "Resource generation",
-    description: "Premium energy crystal generation inside Ether Arcade.",
+    description: "Premium energy crystal generation inside Relay Arcade.",
     simulated: true,
   },
   {
@@ -147,9 +147,9 @@ export function seedProducts(): MembershipProduct[] {
     {
       id: FOUNDERS_ID,
       issuer: DEMO_ISSUER,
-      name: "EtherPass Founders",
+      name: "RelayPass Founders",
       description:
-        "A thirty-day membership that records on Base Sepolia and authorizes premium resource generation in Ether Arcade after destination confirmation.",
+        "A thirty-day membership that records on Base Sepolia and authorizes premium resource generation in Relay Arcade after destination confirmation.",
       category: "Ecosystems",
       priceWei: 1_000_000_000_000_000n,
       durationSeconds: 30 * DAY_SECONDS,

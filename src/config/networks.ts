@@ -1,18 +1,18 @@
 /**
- * Reactive's documented chains are not EtherPass deployments.
+ * Reactive's documented chains are not RelayPass deployments.
  * Mainnet and testnet routes are never mixed.
  * Source: https://dev.reactive.network/origins-and-destinations (read 5 Dec 2026).
  */
 
 export type EnvironmentKind = "mainnet" | "testnet";
-export type EtherPassPresence = "deployed" | "not-deployed";
+export type RelayPassPresence = "deployed" | "not-deployed";
 
 export interface NetworkDefinition {
   name: string;
   chainId: number;
   environment: EnvironmentKind;
   reactive: true;
-  etherpass: EtherPassPresence;
+  etherpass: RelayPassPresence;
   role: string | null;
   explorer: string | null;
   walletConfigured: boolean;

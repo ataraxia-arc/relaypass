@@ -36,7 +36,7 @@ export function PassDetailsPage({ passId }: { passId: string }) {
   }, [actor.mode, local.service, passId, pub.service]);
   if (actor.mode === "live" && local.runtime && passId === "etherpass-founders") {
     return (
-      <Page title="EtherPass Founders">
+      <Page title="RelayPass Founders">
         <p className="text-sm text-secondary">Local integration. Checkout reads the registry price.</p>
         <Link to="/checkout/$passId" params={{ passId }} data-testid="buy-pass" className="mt-4 inline-flex h-11 items-center text-porcelain">
           Continue to checkout
@@ -46,8 +46,8 @@ export function PassDetailsPage({ passId }: { passId: string }) {
   }
   if (actor.mode === "live" && pub.configured && passId === "etherpass-founders") {
     return (
-      <Page title="EtherPass Founders">
-        <p className="text-sm text-secondary">Base Sepolia origin. Ethereum Sepolia destination. Ether Arcade checks the entitlement before premium generation.</p>
+      <Page title="RelayPass Founders">
+        <p className="text-sm text-secondary">Base Sepolia origin. Ethereum Sepolia destination. Relay Arcade checks the entitlement before premium generation.</p>
         <p className="mt-4 text-sm" data-testid="live-price">{chainPrice}</p>
         <p className="mt-2 text-sm text-secondary">New memberships are temporarily unavailable.</p>
         <Link to="/checkout/$passId" params={{ passId }} data-testid="buy-pass" className="mt-4 inline-flex h-11 items-center text-porcelain">

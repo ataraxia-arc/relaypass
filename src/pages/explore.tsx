@@ -47,7 +47,7 @@ export function ExplorePage() {
     return (
       <Page title="Explore" lede="Local integration. This price is read from MembershipRegistry.">
         <Link to="/passes/$passId" params={{ passId: "etherpass-founders" }} data-testid="pass-etherpass-founders" className="text-porcelain">
-          EtherPass Founders
+          RelayPass Founders
         </Link>
         <p className="mt-3 text-sm text-secondary" data-testid="live-price">{livePrice ? `${livePrice} test ETH` : "Reading the registry."}</p>
       </Page>
@@ -68,8 +68,8 @@ export function ExplorePage() {
           </div>
           <div className="p-6 sm:p-8">
             <p className="text-sm text-secondary">Featured membership · Base Sepolia</p>
-            <h2 className="mt-2 font-display text-4xl">EtherPass Founders</h2>
-            <p className="mt-3 max-w-md text-lg text-secondary">Thirty days of destination access for Ether Arcade on Ethereum Sepolia.</p>
+            <h2 className="mt-2 font-display text-4xl">RelayPass Founders</h2>
+            <p className="mt-3 max-w-md text-lg text-secondary">Thirty days of destination access for Relay Arcade on Ethereum Sepolia.</p>
             <p className="mt-4 font-mono text-sm" data-testid="live-price">{livePrice ? `${livePrice} ETH` : "Reading the registry."}</p>
             <p className="mt-2 text-sm text-secondary">New memberships are temporarily unavailable. Existing members can inspect access from My Passes.</p>
           </div>

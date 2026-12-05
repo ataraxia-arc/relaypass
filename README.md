@@ -1,8 +1,8 @@
-# EtherPass
+# RelayPass
 
 Build access across chains.
 
-EtherPass is programmable membership and authorization infrastructure for the Reactive Omni Buildathon, Set It and Forget It track. A membership is recorded on Base Sepolia. Reactive Network observes that event and asks Ethereum Sepolia to store the permission. A destination application enforces the permission in its own contract. Removing the Reactive coordinator would leave the origin event with nowhere to go.
+RelayPass is programmable membership and authorization infrastructure for the Reactive Omni Buildathon, Set It and Forget It track. A membership is recorded on Base Sepolia. Reactive Network observes that event and asks Ethereum Sepolia to store the permission. A destination application enforces the permission in its own contract. Removing the Reactive coordinator would leave the origin event with nowhere to go.
 
 ## Problem
 
@@ -17,7 +17,7 @@ Applications on different chains need the same membership permission. A custom s
 | `AccessController` | Ethereum Sepolia, 11155111 | `0x3Ddf48999F26C7Da9caBC37658601ab6e90fB4c8` |
 | `EtherArcade` | Ethereum Sepolia, 11155111 | `0x241B6815a3A2d4746a736CB9c4bBF287DCd23144` |
 
-One membership is configured: Founders, pass id 1. One permission is configured: premium generation. Ether Arcade is the reference application. It is not the product. There is no mainnet deployment and no second membership route.
+One membership is configured: Founders, pass id 1. One permission is configured: premium generation. Relay Arcade is the reference application. It is not the product. There is no mainnet deployment and no second membership route.
 
 ## Verified lifecycle
 

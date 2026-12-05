@@ -133,7 +133,7 @@ export function MyPassesPage() {
         <article className="grid items-center gap-8 rounded-lg border border-line bg-surface p-5 md:grid-cols-[16rem_1fr]">
           <SpectralPass label="Founders" quiet={liveVersion.includes("expired") || liveVersion.includes("revoked")} className="h-52" />
           <div>
-            <p className="text-sm text-secondary">EtherPass Founders</p>
+            <p className="text-sm text-secondary">RelayPass Founders</p>
             <h2 className="mt-1 font-display text-3xl" data-testid="live-membership">{liveVersion}</h2>
             <p className="mt-3 text-sm text-secondary" data-testid="live-destination">{liveAccess}</p>
             <p className="mt-2 text-sm text-secondary">
@@ -159,7 +159,7 @@ export function MyPassesPage() {
                 });
               }}>Review renewal</Button>
               <Button variant="line" disabled={!behind} onClick={() => reviewAction("resyncMembership")}>Review resync</Button>
-              <Link to="/apps/arcade" className="cta-secondary inline-flex h-11 items-center px-4 text-sm">Open Ether Arcade</Link>
+              <Link to="/apps/arcade" className="cta-secondary inline-flex h-11 items-center px-4 text-sm">Open Relay Arcade</Link>
             </div>
             {!publicOperationEnabled("renew") ? <p className="mt-4 text-sm text-secondary">Renewal and resync are reviewed here and are not submitted. Each one spends the callback reserve.</p> : null}
             {liveNote ? <p className="mt-3 text-sm text-secondary" role="status">{liveNote}</p> : null}
@@ -241,7 +241,7 @@ export function MyPassesPage() {
                   Details
                 </Link>
                 <Link to="/apps/arcade" data-testid="open-arcade" className="inline-flex h-11 items-center rounded-md border border-line px-4 text-sm">
-                  Ether Arcade
+                  Relay Arcade
                 </Link>
               </div>
             </article>

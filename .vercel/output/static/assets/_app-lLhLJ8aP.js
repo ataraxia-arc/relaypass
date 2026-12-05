@@ -1,0 +1,1 @@
+import{t as e}from"./chrome-DG_iC3sa.js";var t=e;export{t as component};

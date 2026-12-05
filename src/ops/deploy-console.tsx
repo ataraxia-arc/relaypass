@@ -1054,7 +1054,7 @@ export function DeployConsole() {
 
   return (
     <main className="mx-auto min-w-0 max-w-3xl overflow-x-clip px-4 py-10 text-porcelain" data-testid="ops-console">
-      <p className="text-sm text-secondary">Temporary developer console. Not part of public EtherPass. No transaction is sent until you approve it in the wallet.</p>
+      <p className="text-sm text-secondary">Temporary developer console. Not part of public RelayPass. No transaction is sent until you approve it in the wallet.</p>
       <h1 className="mt-3 font-display text-4xl tracking-tight">Phase 3B signer</h1>
       <p className="mt-3 break-all text-sm text-secondary">Funded signer {SIGNER}. A different connected account cannot sign. Public checkout stays off.</p>
       <p className="mt-4 text-sm break-all" data-testid="ops-balances">{balances}</p>

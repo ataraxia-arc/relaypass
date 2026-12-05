@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-D3jfb0Ew.js";import{n as t}from"./index-YPG5cJuy.js";import{t as n}from"./my-passes-olXIeZPi.js";var r=e(),i=function(){let{passId:e}=t.useParams();return(0,r.jsx)(n,{passId:e})};export{i as component};

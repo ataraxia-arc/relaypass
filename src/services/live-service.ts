@@ -119,7 +119,7 @@ export function createLiveService(ports: LivePorts): EtherPassService {
       return {
         id: FOUNDERS_ID,
         issuer: pass.issuer,
-        name: "EtherPass Founders",
+        name: "RelayPass Founders",
         description: "Origin membership on Base Sepolia.",
         category: "Applications" as const,
         priceWei: pass.priceWei,
@@ -220,7 +220,7 @@ export function createLiveService(ports: LivePorts): EtherPassService {
       const action = mode === "premium" ? "premium" : "standard";
       const result = await send(ports, action, member, FOUNDERS_ID, arcadeAddress, method, [], false);
       if (!result.ok) return { ok: false as const, code: result.code, message: result.message };
-      if (!arcadeAddress) return { ok: false as const, code: "NOT_CONFIGURED" as const, message: "Ether Arcade is not deployed." };
+      if (!arcadeAddress) return { ok: false as const, code: "NOT_CONFIGURED" as const, message: "Relay Arcade is not deployed." };
       const balance = await ports.destination.readContract({
         address: arcadeAddress,
         abi: arcade,
@@ -456,7 +456,7 @@ export async function readOriginActive(ports: LivePorts, member: Address): Promi
 }
 
 export async function getResourceBalance(ports: LivePorts, member: Address): Promise<bigint> {
-  if (!ports.deployment.arcade.address) throw new ChainReadError("Ether Arcade is not deployed.");
+  if (!ports.deployment.arcade.address) throw new ChainReadError("Relay Arcade is not deployed.");
   return ports.destination.readContract({
     address: ports.deployment.arcade.address,
     abi: arcade,

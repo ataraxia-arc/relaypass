@@ -70,7 +70,7 @@ function LiveCheckout({ passId }: { passId: string }) {
   if (passId !== "etherpass-founders") {
     return (
       <Page title="Checkout">
-        <Notice title="This membership is not on the public registry.">Only EtherPass Founders is deployed.</Notice>
+        <Notice title="This membership is not on the public registry.">Only RelayPass Founders is deployed.</Notice>
       </Page>
     );
   }
@@ -82,7 +82,7 @@ function LiveCheckout({ passId }: { passId: string }) {
   return (
     <Page title="Checkout" lede="New memberships are temporarily unavailable. This page will not broadcast a purchase.">
       <div className="grid items-start gap-8 lg:grid-cols-2">
-        <SpectralPass label="EtherPass Founders" className="mx-auto h-64 w-full max-w-md" />
+        <SpectralPass label="RelayPass Founders" className="mx-auto h-64 w-full max-w-md" />
         <section>
           <p className="text-sm text-secondary">Status</p>
           <h2 className="mt-1 font-display text-4xl" data-testid="checkout-stage">{stage}</h2>

@@ -19,7 +19,7 @@ const MORE = [
 ] as const;
 
 const TITLES: Array<[string, string]> = [
-  ["/apps/arcade", "Ether Arcade"],
+  ["/apps/arcade", "Relay Arcade"],
   ["/examples", "Reference"],
   ["/checkout", "Checkout"],
   ["/console/memberships", "Memberships"],
@@ -67,14 +67,14 @@ export function AppShell() {
   const [more, setMore] = useState(false);
   const [collapsed, setCollapsed] = useState(false);
   const path = useRouterState({ select: (state) => state.location.pathname });
-  const title = TITLES.find(([prefix]) => path === prefix || path.startsWith(`${prefix}/`))?.[1] ?? "EtherPass";
+  const title = TITLES.find(([prefix]) => path === prefix || path.startsWith(`${prefix}/`))?.[1] ?? "RelayPass";
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [path]);
   return (
     <div className={collapsed ? "min-h-screen md:grid md:grid-cols-[4.5rem_1fr]" : "min-h-screen md:grid md:grid-cols-[15.5rem_1fr]"}>
       <aside className="hidden border-r border-line md:flex md:flex-col md:px-3 md:py-5">
-        {collapsed ? <Link to="/" className="mx-auto" aria-label="etherpass home"><span className="font-display text-mint">ep.</span></Link> : <Wordmark />}
+        {collapsed ? <Link to="/" className="mx-auto" aria-label="relaypass home"><span className="font-display text-mint">rp.</span></Link> : <Wordmark />}
         <button type="button" className="mt-4 hidden size-9 items-center justify-center rounded-lg text-secondary hover:text-porcelain md:flex" aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"} onClick={() => setCollapsed((value) => !value)}>
           {collapsed ? "»" : "«"}
         </button>

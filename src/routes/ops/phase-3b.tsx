@@ -24,7 +24,7 @@ function OpsRoute() {
 export const Route = createFileRoute("/ops/phase-3b")({
   head: () => ({
     meta: [
-      { title: "EtherPass" },
+      { title: "RelayPass" },
       { name: "robots", content: "noindex" },
     ],
   }),

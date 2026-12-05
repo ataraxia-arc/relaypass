@@ -1,4 +1,4 @@
-# EtherPass visual system
+# RelayPass visual system
 
 Definitive frontend specification for the Electric Dream reconstruction. Tokens in `src/styles.css` are the implementation source. This file records decisions separately from reference measurements.
 
@@ -23,11 +23,11 @@ Adopted equivalents:
 | Use cases | Radix Tabs |
 | Checkout | Existing route, unchanged |
 | My Passes | Existing wallet reads, spectral empty/owned treatment where rendered |
-| Ether Arcade | Faceted spectral crystal |
+| Relay Arcade | Faceted spectral crystal |
 | Developer code | Local code panel with copy and language switch |
 | Footer CTA | Spectral closing band |
 
-## EtherPass decisions
+## RelayPass decisions
 
 Neutrals carry the workspace. The spectral palette is concentrated in the signature pass, the cross-chain beam, the crystal, and the closing band. Approximate balance: dark neutral field, spectral color on artwork, high-intensity light only on the pass and crystal.
 
@@ -75,7 +75,7 @@ Motion targets: hover 160–220ms, section content stays visible without scroll-
 
 Three offset translucent sheets, about 1.6:1, with a thin metal edge. Front sheet carries the wordmark. Pink sits back, cobalt in the middle, mint in front. Studio key light plus cyan and violet rims. Restrained bloom on desktop only. Pointer tilt returns with a damped follow. It is not a torus.
 
-The navigation mark is the same three-layer geometry as an SVG. The wordmark is `etherpass.`
+The navigation mark is the same three-layer geometry as an SVG. The wordmark is `relaypass.`
 
 ## Logos
 

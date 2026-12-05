@@ -37,7 +37,7 @@ export function SpectralPass({ label = "Origin · Reactive · Destination", quie
       <span className="spectral-pass-layer back" />
       <span className="spectral-pass-layer mid" />
       <span className="spectral-pass-layer front">
-        <span className="spectral-pass-mark">etherpass.</span>
+        <span className="spectral-pass-mark">relaypass.</span>
         <span className="spectral-pass-meta">{label}</span>
       </span>
     </div>

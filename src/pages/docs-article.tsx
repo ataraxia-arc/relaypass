@@ -62,15 +62,15 @@ export function DocArticle({ slug }: { slug: string }) {
 function Overview() {
   return (
     <article>
-      <h1 className="font-display text-4xl">EtherPass</h1>
+      <h1 className="font-display text-4xl">RelayPass</h1>
       <P>Programmable membership and authorization across chains. An application on Ethereum can enforce a permission that originated as a membership on Base, without running its own synchronization service.</P>
-      <P>The deployed route is Base Sepolia, Reactive Lasna, and Ethereum Sepolia. One membership and one permission are configured. Ether Arcade is the reference application that consumes that permission.</P>
+      <P>The deployed route is Base Sepolia, Reactive Lasna, and Ethereum Sepolia. One membership and one permission are configured. Relay Arcade is the reference application that consumes that permission.</P>
       <ul className="mt-6 grid gap-2 text-sm">
         {DOC_NAV.filter((item) => item.slug).map((item) => (
           <li key={item.slug}><Link to="/docs/$slug" params={{ slug: item.slug }} className="text-porcelain">{item.title}</Link></li>
         ))}
         <li><Link to="/console" className="text-porcelain">Developer console</Link></li>
-        <li><Link to="/apps/arcade" className="text-porcelain">Ether Arcade reference integration</Link></li>
+        <li><Link to="/apps/arcade" className="text-porcelain">Relay Arcade reference integration</Link></li>
       </ul>
     </article>
   );
@@ -82,19 +82,19 @@ function Quickstart() {
       <h1 className="font-display text-4xl">Quickstart</h1>
       <P>Read authorization from the deployed AccessController. A membership purchase is not required for this query.</P>
       <H id="permission">1. Supported membership and permission</H>
-      <P>Pass id <span className="font-mono text-porcelain">1</span> is EtherPass Founders. The only permission is <span className="font-mono text-porcelain">{PREMIUM_GENERATION_ID}</span>, the keccak256 of <span className="font-mono">ETHER_ARCADE_PREMIUM_GENERATION</span>.</P>
+      <P>Pass id <span className="font-mono text-porcelain">1</span> is RelayPass Founders. The only permission is <span className="font-mono text-porcelain">{PREMIUM_GENERATION_ID}</span>, the keccak256 of <span className="font-mono">ETHER_ARCADE_PREMIUM_GENERATION</span>.</P>
       <H id="network">2. Destination network</H>
       <P>Use Ethereum Sepolia, chain id 11155111. Origin reads use Base Sepolia. The application check uses the destination.</P>
       <H id="address">3. Address and ABI</H>
-      <P>AccessController is <span className="font-mono text-porcelain">{publicDeployment.controller.address}</span>. Download the ABI from the contract reference. There is no hosted EtherPass API and no published npm SDK.</P>
+      <P>AccessController is <span className="font-mono text-porcelain">{publicDeployment.controller.address}</span>. Download the ABI from the contract reference. There is no hosted RelayPass API and no published npm SDK.</P>
       <H id="query">4. Query a wallet</H>
       <CodeBlock label="TypeScript" code={TYPESCRIPT_EXAMPLE} />
       <H id="enforce">5. Enforce it in the execution path</H>
-      <P>A disabled button is not authorization. The contract that performs the protected action must call <span className="font-mono">hasAccess</span> itself. Ether Arcade does this inside <span className="font-mono">generatePremium</span>.</P>
+      <P>A disabled button is not authorization. The contract that performs the protected action must call <span className="font-mono">hasAccess</span> itself. Relay Arcade does this inside <span className="font-mono">generatePremium</span>.</P>
       <H id="states">6. Authorized and unauthorized</H>
       <P><span className="font-mono">true</span> means the stored entitlement is active and unexpired. <span className="font-mono">false</span> means missing, revoked, expired, or a different pass or permission. It does not tell those cases apart. Read <span className="font-mono">getEntitlement</span> when you need the version and expiry.</P>
       <H id="reference">7. Reference application</H>
-      <P><Link to="/apps/arcade" className="text-porcelain">Open Ether Arcade</Link>. Standard generation does not check a membership. Premium generation does.</P>
+      <P><Link to="/apps/arcade" className="text-porcelain">Open Relay Arcade</Link>. Standard generation does not check a membership. Premium generation does.</P>
     </article>
   );
 }
@@ -185,11 +185,11 @@ function Networks() {
   return (
     <article>
       <h1 className="font-display text-4xl">Networks</h1>
-      <P>EtherPass is deployed on three testnets. Other networks that Reactive supports are not EtherPass deployments. Mainnet contracts are not deployed.</P>
+      <P>RelayPass is deployed on three testnets. Other networks that Reactive supports are not RelayPass deployments. Mainnet contracts are not deployed.</P>
       <ul className="mt-6 grid gap-3 text-sm">
         <li>Base Sepolia, chain id 84532. Origin. <a className="text-porcelain" href={explorerAddress(84532, publicDeployment.registry.address ?? "") ?? "#"}>Registry</a></li>
         <li>Reactive Lasna, chain id 5318007. Coordination. <a className="text-porcelain" href={explorerAddress(5318007, publicDeployment.coordinator.address ?? "") ?? "#"}>Coordinator</a></li>
-        <li>Ethereum Sepolia, chain id 11155111. Destination and Ether Arcade.</li>
+        <li>Ethereum Sepolia, chain id 11155111. Destination and Relay Arcade.</li>
       </ul>
       <P>WalletConnect is not enabled. Injected wallets that announce EIP-6963 can connect. ENS names resolve against Ethereum mainnet and are not used for access.</P>
     </article>
@@ -225,7 +225,7 @@ function Reference() {
   return (
     <article>
       <h1 className="font-display text-4xl">Reference application</h1>
-      <P>Ether Arcade is not the product. It shows two paths on Ethereum Sepolia. generateStandard adds 10 crystals for any caller. generatePremium adds 50 only when hasAccess is true for Founders and the premium permission. The contract reverts otherwise.</P>
+      <P>Relay Arcade is the reference integration, not the product. The deployed contract is still named EtherArcade. generateStandard adds 10 crystals for any caller. generatePremium adds 50 only when hasAccess is true for Founders and the premium permission. The contract reverts otherwise.</P>
       <P><Link to="/apps/arcade" className="text-porcelain">Open the reference integration</Link>.</P>
     </article>
   );

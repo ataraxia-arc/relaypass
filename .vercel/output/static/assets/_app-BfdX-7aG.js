@@ -1,1 +1,0 @@
-import{t as e}from"./chrome-CDLljC89.js";var t=e;export{t as component};

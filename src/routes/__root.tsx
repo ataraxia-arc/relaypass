@@ -9,7 +9,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "EtherPass" },
+      { title: "RelayPass" },
       {
         name: "description",
         content: "Build access across chains. Programmable membership and authorization infrastructure powered by Reactive Network.",

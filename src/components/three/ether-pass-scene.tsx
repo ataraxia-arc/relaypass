@@ -16,7 +16,7 @@ function FacePlate({ quiet }: { quiet: boolean }) {
     context.clearRect(0, 0, 1280, 800);
     context.fillStyle = quiet ? "rgba(232,234,240,0.72)" : "rgba(245,247,250,0.92)";
     context.font = "600 92px Inter Tight, Inter, sans-serif";
-    context.fillText("etherpass.", 88, 390);
+    context.fillText("relaypass.", 88, 390);
     context.fillStyle = quiet ? "rgba(167,170,183,0.8)" : "rgba(3,242,216,0.95)";
     context.font = "500 28px Inter, sans-serif";
     context.fillText("ORIGIN", 90, 470);
@@ -79,7 +79,7 @@ function Sheet({
   );
 }
 
-function EtherPassObject({ visual, reduced }: { visual: PassVisual; reduced: boolean }) {
+function RelayPassObject({ visual, reduced }: { visual: PassVisual; reduced: boolean }) {
   const group = useRef<THREE.Group>(null);
   const pointer = useRef({ x: 0, y: 0 });
   const quiet = visual === "expired" || visual === "revoked";
@@ -130,7 +130,7 @@ function EtherPassObject({ visual, reduced }: { visual: PassVisual; reduced: boo
   );
 }
 
-export function EtherPassScene({ visual = "available", paused = false }: { visual?: PassVisual; paused?: boolean }) {
+export function RelayPassScene({ visual = "available", paused = false }: { visual?: PassVisual; paused?: boolean }) {
   const [mobile, setMobile] = useState(false);
   const [reduced, setReduced] = useState(false);
   useEffect(() => {
@@ -174,7 +174,7 @@ export function EtherPassScene({ visual = "available", paused = false }: { visua
           <Lightformer form="rect" intensity={1.1} position={[3.2, -0.2, 1]} scale={[2, 3, 1]} color="#E15CC2" />
         </Environment>
       ) : null}
-      <EtherPassObject visual={visual} reduced={reduced} />
+      <RelayPassObject visual={visual} reduced={reduced} />
       {!mobile && !reduced ? (
         <EffectComposer enableNormalPass={false} multisampling={0}>
           <Bloom intensity={0.18} luminanceThreshold={0.82} mipmapBlur />

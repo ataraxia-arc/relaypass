@@ -55,18 +55,18 @@ export function OverviewPage() {
             <SpectralPass label="Founders" />
             <div>
               <p className="text-xs tracking-[0.14em] text-secondary uppercase">Featured membership</p>
-              <h2 className="mt-2 font-display text-3xl">EtherPass Founders</h2>
-              <p className="mt-2 text-secondary">Thirty days of destination access for Ether Arcade. Price and availability are read from Base Sepolia.</p>
+              <h2 className="mt-2 font-display text-3xl">RelayPass Founders</h2>
+              <p className="mt-2 text-secondary">Thirty days of destination access for Relay Arcade. Price and availability are read from Base Sepolia.</p>
               <Link to="/explore" className="mt-4 inline-flex text-sm text-mint">Open Explore</Link>
             </div>
           </article>
           <article className="stage-panel flex flex-col justify-between p-5 sm:p-6 lg:col-span-5">
             <div>
               <p className="text-xs tracking-[0.14em] text-secondary uppercase">Connected application</p>
-              <h2 className="mt-2 font-display text-3xl">Ether Arcade</h2>
+              <h2 className="mt-2 font-display text-3xl">Relay Arcade</h2>
               <p className="mt-2 text-secondary">Premium generation stays closed until AccessController confirms the wallet. No balance is invented here.</p>
             </div>
-            <Link to="/apps/arcade" className="cta-secondary mt-6 w-fit">Open Ether Arcade</Link>
+            <Link to="/apps/arcade" className="cta-secondary mt-6 w-fit">Open Relay Arcade</Link>
           </article>
         </div>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
@@ -96,10 +96,10 @@ export function OverviewPage() {
         <article className="stage-panel p-5">
           <h2 className="text-sm text-secondary">Destination</h2>
           <p className="mt-3 text-porcelain">{access}</p>
-          <Link to="/apps/arcade" className="mt-4 inline-flex text-sm text-mint">Ether Arcade</Link>
+          <Link to="/apps/arcade" className="mt-4 inline-flex text-sm text-mint">Relay Arcade</Link>
         </article>
         <article className="stage-panel p-5">
-          <h2 className="text-sm text-secondary">Ether Arcade</h2>
+          <h2 className="text-sm text-secondary">Relay Arcade</h2>
           <p className="mt-3 font-display text-5xl" data-testid="overview-crystals">{crystals ?? "—"}</p>
           <p className="mt-1 text-sm text-secondary">Crystal balance on Ethereum Sepolia</p>
         </article>

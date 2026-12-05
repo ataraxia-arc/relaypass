@@ -7,7 +7,7 @@ export function ConsoleOverview() {
       <h1 className="font-display text-3xl">Start building</h1>
       <div className="mt-8 grid gap-3 sm:grid-cols-3">
         <Link to="/console/inspector" className="rounded-2xl border border-line bg-surface p-4 text-sm">Check access</Link>
-        <Link to="/docs/$slug" params={{ slug: "quickstart" }} className="rounded-2xl border border-line bg-surface p-4 text-sm">Integrate EtherPass</Link>
+        <Link to="/docs/$slug" params={{ slug: "quickstart" }} className="rounded-2xl border border-line bg-surface p-4 text-sm">Integrate RelayPass</Link>
         <Link to="/apps/arcade" className="rounded-2xl border border-line bg-surface p-4 text-sm">Open reference application</Link>
       </div>
       <div className="mt-8 flex flex-wrap items-center gap-3 text-sm">
